@@ -619,13 +619,13 @@
   </style>
   <style>
     /* Centered section intros (matches Home, About, Brands, Creators) */
-    section.section[data-audience-only="creator"]:not(#faq) > .container > .kicker { display: flex; justify-content: center; }
-    section.section[data-audience-only="creator"]:not(#faq) > .container > h2,
-    section.section[data-audience-only="creator"]:not(#faq) > .container > .lead,
-    section.section[data-audience-only="creator"]:not(#faq) > .container > p {
+    section.section[data-audience-only]:not(#faq):not(#brand-faq) > .container > .kicker { display: flex; justify-content: center; }
+    section.section[data-audience-only]:not(#faq):not(#brand-faq) > .container > h2,
+    section.section[data-audience-only]:not(#faq):not(#brand-faq) > .container > .lead,
+    section.section[data-audience-only]:not(#faq):not(#brand-faq) > .container > p {
       text-align: center; margin-left: auto !important; margin-right: auto !important; max-width: none !important; text-wrap: balance;
     }
-    section.section[data-audience-only="creator"]:not(#faq) > .container > .actions { justify-content: center; }
+    section.section[data-audience-only]:not(#faq):not(#brand-faq) > .container > .actions { justify-content: center; }
     /* Centered closing CTA (same as Creators) */
     .cta-block--center .container { text-align: center; }
     .cta-block--center .cta-block__inner { max-width: 720px; margin: 0 auto; display: flex; flex-direction: column; align-items: center; }
@@ -861,7 +861,7 @@
     <div class="container">
       <div class="kicker"><i></i> Plans</div>
       <h2>3 ways to work with Junglee.</h2>
-      <p class="lead" style="max-width: 64ch;">Two self-managed plans, and one program where our team builds the channel with you. You can move up at any time.</p>
+      <p class="lead" style="max-width: 64ch;">Two self-managed plans powered by AI coaching, and one program where JT and the Junglee team build the channel with you, with the AI coaching included. You can move up at any time.</p>
       <div class="grid3" style="margin-top: 36px;">
         <div class="card" style="display:flex; flex-direction:column;">
           <div class="num" style="font-family: var(--font-mono); color: var(--color-teal); font-size: 0.74rem; letter-spacing: 0.18em; font-weight: 600; margin-bottom: 10px; text-transform: uppercase;">Academy Core</div>
@@ -876,7 +876,7 @@
         <div class="card" style="display:flex; flex-direction:column;">
           <div class="num" style="font-family: var(--font-mono); color: var(--color-teal); font-size: 0.74rem; letter-spacing: 0.18em; font-weight: 600; margin-bottom: 10px; text-transform: uppercase;">Junglee Managed Services</div>
           <h3>For brands that want our team building the channel with them.</h3>
-          <p class="tier-price">$7,500<small>/month + 5% of shop GMV</small></p><ul class="tier-list"><li>Shop setup, listings and storefront optimization</li><li>Full affiliate management, built for your brand</li><li>Campaign calendar, promotions and ads</li><li>Content and LIVE playbooks, reporting and team training</li><li>12-month program with a 90-day review. Academy access included</li></ul><a class="btn primary" href="https://calendar.app.google/wNeddQ4QkH4hKmYS8" target="_blank" rel="noopener">Book a strategy call <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a href="/brands#what-we-do" style="margin-top:12px; font-size:0.9rem; font-weight:600; color: var(--color-teal);">See everything included</a>
+          <p class="tier-price">$7,500<small>/month + 5% of shop GMV</small></p><ul class="tier-list"><li>Run with you by JT and the Junglee team</li><li>Everything in Academy Pro: your dashboard, lessons and AI coaching</li><li>Shop setup, listings and storefront optimization</li><li>Full affiliate management, built for your brand</li><li>Campaign calendar, promotions and ads</li><li>Content and LIVE playbooks, reporting and team training</li><li>12-month program with a 90-day review</li></ul><a class="btn primary" href="https://calendar.app.google/wNeddQ4QkH4hKmYS8" target="_blank" rel="noopener">Book a strategy call <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a href="/brands#what-we-do" style="margin-top:12px; font-size:0.9rem; font-weight:600; color: var(--color-teal);">See everything included</a>
         </div>
       </div>
       <p style="margin-top: 24px; color: var(--color-ink-soft); font-size: 0.92rem; max-width: 70ch;">Core and Pro are billed monthly and you can cancel anytime. Core can upgrade to Pro in the app; Pro can move to Managed Services with a strategy call. Results depend on your category, products, inventory and the time your team puts in.</p>
