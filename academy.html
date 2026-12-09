@@ -130,7 +130,7 @@
     /* Brand hero stays centered, single column */
     .hero--academy.hero--brand .hero-grid { display: block; text-align: center; max-width: min(960px, 100%); margin: 0 auto; }
     .hero--academy.hero--brand .hero-text { text-align: center; }
-    .hero--academy.hero--brand .lead { margin-left: auto; margin-right: auto; }
+    .hero--academy.hero--brand .lead { margin-left: auto; margin-right: auto; max-width: 78ch; text-wrap: balance; }
     .hero--academy.hero--brand .actions { justify-content: center; }
 
     /* ===== Phone-frame hero visual =====
@@ -619,13 +619,13 @@
   </style>
   <style>
     /* Centered section intros (matches Home, About, Brands, Creators) */
-    section.section[data-audience-only="creator"]:not(#faq) > .container > .kicker { display: flex; justify-content: center; }
-    section.section[data-audience-only="creator"]:not(#faq) > .container > h2,
-    section.section[data-audience-only="creator"]:not(#faq) > .container > .lead,
-    section.section[data-audience-only="creator"]:not(#faq) > .container > p {
+    section.section[data-audience-only]:not(#faq):not(#brand-faq) > .container > .kicker { display: flex; justify-content: center; }
+    section.section[data-audience-only]:not(#faq):not(#brand-faq) > .container > h2,
+    section.section[data-audience-only]:not(#faq):not(#brand-faq) > .container > .lead,
+    section.section[data-audience-only]:not(#faq):not(#brand-faq) > .container > p {
       text-align: center; margin-left: auto !important; margin-right: auto !important; max-width: none !important; text-wrap: balance;
     }
-    section.section[data-audience-only="creator"]:not(#faq) > .container > .actions { justify-content: center; }
+    section.section[data-audience-only]:not(#faq):not(#brand-faq) > .container > .actions { justify-content: center; }
     /* Centered closing CTA (same as Creators) */
     .cta-block--center .container { text-align: center; }
     .cta-block--center .cta-block__inner { max-width: 720px; margin: 0 auto; display: flex; flex-direction: column; align-items: center; }
@@ -764,51 +764,205 @@
     </div>
   </section>
 
-  <!-- HERO — BRAND (Cinematic Coming Soon teaser) -->
+  <!-- HERO — BRAND -->
   <section class="hero hero--academy hero--brand reveal" data-audience-only="brand">
     <div class="container">
-      <div class="brand-stage" aria-label="Brand Academy teaser">
-        <div class="brand-phone" role="img" aria-label="Phone showing a Brand Academy unboxing teaser">
-          <div class="brand-phone__notch"></div>
-          <div class="brand-phone__screen">
-            <!-- Portrait state: rotate-your-phone prompt -->
-            <div class="brand-phone__prompt">
-              <svg class="brand-phone__prompt-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <rect x="7" y="2.5" width="10" height="19" rx="2"/>
-                <path d="M11 18.5h2"/>
-                <!-- Curved arrow on the RIGHT side, pointing clockwise (down
-                     and around) to indicate rotating the phone to the right. -->
-                <path d="M21 11.5a9 9 0 0 0-4-3.5"/>
-                <polyline points="21 7.5 21 11.5 17 11.5"/>
-              </svg>
-              <div class="brand-phone__prompt-text">Rotate<br>your phone</div>
-              <div class="brand-phone__prompt-sub">Trailer loading…</div>
-            </div>
-            <!-- Landscape state: cinematic teaser -->
-            <div class="brand-phone__teaser">
-              <p class="brand-phone__teaser-eyebrow">Junglee Studios Presents</p>
-              <p class="brand-phone__teaser-title">BRAND ACADEMY</p>
-              <p class="brand-phone__teaser-sub">Unboxing Soon</p>
-              <div class="brand-phone__loading">
-                <div class="brand-phone__loading-track">
-                  <div class="brand-phone__loading-fill"></div>
-                </div>
-                <div class="brand-phone__loading-meta">
-                  <span>Loading</span>
-                  <strong id="brandLoadingPct">0%</strong>
-                </div>
-              </div>
-            </div>
-          </div>
+      <div class="hero-grid">
+        <div class="hero-text">
+        <div class="kicker"><i></i> Junglee Brand Academy</div>
+        <h1>
+          Run your TikTok Shop<br>
+          <span class="accent">with a clear plan.</span>
+        </h1>
+        <p class="lead">
+          Connect your TikTok Shop and Junglee Brand Academy turns your sales, products and orders into daily next steps, short lessons and tools for your whole team. Run it yourselves, or have our team build the channel with you.
+        </p>
+        <p class="lead" style="font-size: 0.95rem; color: rgba(255,255,255,0.65); margin-top: -8px;">
+          A TikTok-approved app. Designed by JT and the Junglee team. Delivered by AI.
+        </p>
+        <div class="actions">
+          <a class="btn primary" href="#brand-plans">See plans <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          <a class="btn secondary" href="https://academy.jungleestudios.com/#/brand/login" target="_blank" rel="noopener">Member login</a>
+        </div>
         </div>
       </div>
+    </div>
+  </section>
 
-      <p class="brand-stage__caption">You'll know when it drops.</p>
-      <div class="brand-stage__cta-row">
-        <a class="btn primary" href="https://calendar.app.google/wNeddQ4QkH4hKmYS8" target="_blank" rel="noopener">
-          Can't wait? Book a call
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        </a>
+  <!-- ==================== BRAND-ONLY CONTENT ==================== -->
+  <style>
+    .tier-list { list-style: none; margin: 14px 0 20px; padding: 0; }
+    .tier-list li { position: relative; padding: 5px 0 5px 20px; font-size: 0.95rem; line-height: 1.45; color: var(--color-text-secondary); }
+    .tier-list li::before { content: ""; position: absolute; left: 2px; top: 13px; width: 7px; height: 7px; border-radius: 50%; background: var(--color-teal); }
+    .tier-price { font-family: var(--font-display, inherit); font-weight: 800; font-size: 1.7rem; color: var(--color-ink); margin: 2px 0 2px; }
+    .tier-price small { font-size: 0.9rem; font-weight: 600; color: var(--color-text-secondary); }
+    [data-audience-only="brand"] .card .btn { margin-top: auto; align-self: flex-start; }
+    #brand-plans .card, #brand-addons .card { background: #fff; border: 1px solid rgba(22,24,28,0.10); }
+    #brand-plans .card h3, #brand-addons .card h3 { color: var(--color-ink); }
+    #brand-plans .card p, #brand-addons .card p { color: var(--color-text-secondary); }
+    #brand-plans .card--featured { border: 2px solid var(--color-coral); }
+  </style>
+
+  <section class="section section-light reveal" data-audience-only="brand">
+    <div class="container">
+      <div class="kicker"><i></i> How it works</div>
+      <h2>From sign-up to a working plan in 4 steps.</h2>
+      <p class="lead" style="max-width: 64ch;">Junglee Brand Academy is for brands with a TikTok Shop. Connecting your shop is what opens the Academy, so everything you see is built from your own numbers.</p>
+      <div class="stages-grid">
+        <div class="stage-tier"><div class="stage-tier__num">Step 1</div><h4 class="stage-tier__title">Choose your plan</h4><p class="stage-tier__gate">Start with Academy Core or Academy Pro, or book a strategy call about Junglee Managed Services.</p></div>
+        <div class="stage-tier"><div class="stage-tier__num">Step 2</div><h4 class="stage-tier__title">Connect your shop</h4><p class="stage-tier__gate">Add the Junglee app from the TikTok Seller Center App Store. Your sales, products and orders start flowing in, and the Academy opens.</p></div>
+        <div class="stage-tier"><div class="stage-tier__num">Step 3</div><h4 class="stage-tier__title">Link Junglee as your partner</h4><p class="stage-tier__gate">Approve Junglee Studios as your TikTok Shop partner agency in Seller Center, then invite your team.</p></div>
+        <div class="stage-tier"><div class="stage-tier__num">Step 4</div><h4 class="stage-tier__title">Work the plan</h4><p class="stage-tier__gate">Daily moves on Home, lessons by growth phase, and insights that show where the shop is strong and where it is thin.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-charcoal reveal" data-audience-only="brand">
+    <div class="container">
+      <div class="kicker"><i></i> Inside the Academy</div>
+      <h2>One place for the team that runs your TikTok Shop.</h2>
+      <p class="lead" style="max-width: 64ch;">Built on your own shop data, across all 4 ways to sell on TikTok Shop: ShopTab, Video, LIVE and Affiliate.</p>
+      <div class="grid3" style="margin-top: 36px;">
+        <div class="card" style="display:flex; flex-direction:column;">
+          <div class="num" style="font-family: var(--font-mono); color: var(--color-coral); font-size: 0.74rem; letter-spacing: 0.18em; font-weight: 600; margin-bottom: 10px; text-transform: uppercase;">Home</div>
+          <h3>Know what to do today.</h3>
+          <p>Daily moves built from your shop&rsquo;s numbers, a growth focus for the week, and a setup checklist that gets you connected.</p>
+        </div>
+        <div class="card" style="display:flex; flex-direction:column;">
+          <div class="num" style="font-family: var(--font-mono); color: var(--color-teal); font-size: 0.74rem; letter-spacing: 0.18em; font-weight: 600; margin-bottom: 10px; text-transform: uppercase;">Insights</div>
+          <h3>See what is working.</h3>
+          <p>Sales by channel, a growth tracker, shop health against TikTok&rsquo;s thresholds, reports and a 90-day review.</p>
+        </div>
+        <div class="card" style="display:flex; flex-direction:column;">
+          <div class="num" style="font-family: var(--font-mono); color: var(--color-coral); font-size: 0.74rem; letter-spacing: 0.18em; font-weight: 600; margin-bottom: 10px; text-transform: uppercase;">Money</div>
+          <h3>Know what you keep.</h3>
+          <p>Take-home after fees, settlements and cost against return, not only GMV.</p>
+        </div>
+        <div class="card" style="display:flex; flex-direction:column;">
+          <div class="num" style="font-family: var(--font-mono); color: var(--color-teal); font-size: 0.74rem; letter-spacing: 0.18em; font-weight: 600; margin-bottom: 10px; text-transform: uppercase;">Products &amp; Content</div>
+          <h3>From product to video.</h3>
+          <p>Your TikTok Shop products in one view. Send any product to the Video Kit for hooks, scripts and shot lists, then plan it on the content calendar.</p>
+        </div>
+        <div class="card" style="display:flex; flex-direction:column;">
+          <div class="num" style="font-family: var(--font-mono); color: var(--color-coral); font-size: 0.74rem; letter-spacing: 0.18em; font-weight: 600; margin-bottom: 10px; text-transform: uppercase;">Level Up</div>
+          <h3>Train the team.</h3>
+          <p>A growth map and short lessons by phase, from setup to scaling. Each lesson ends with a quick check and a task to do in the shop.</p>
+        </div>
+        <div class="card" style="display:flex; flex-direction:column;">
+          <div class="num" style="font-family: var(--font-mono); color: var(--color-teal); font-size: 0.74rem; letter-spacing: 0.18em; font-weight: 600; margin-bottom: 10px; text-transform: uppercase;">Coach &amp; Team</div>
+          <h3>Answers for every role.</h3>
+          <p>An AI coach that answers from your shop&rsquo;s data, plus seats and views for marketing, ecommerce and finance, with lessons you can assign by role.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-light reveal" id="brand-plans" data-audience-only="brand">
+    <div class="container">
+      <div class="kicker"><i></i> Plans</div>
+      <h2>3 ways to work with Junglee.</h2>
+      <p class="lead" style="max-width: 64ch;">Two self-managed plans powered by AI coaching, and one program where JT and the Junglee team build the channel with you, with the AI coaching included. You can move up at any time.</p>
+      <div class="grid3" style="margin-top: 36px;">
+        <div class="card" style="display:flex; flex-direction:column;">
+          <div class="num" style="font-family: var(--font-mono); color: var(--color-teal); font-size: 0.74rem; letter-spacing: 0.18em; font-weight: 600; margin-bottom: 10px; text-transform: uppercase;">Academy Core</div>
+          <h3>For brands launching or running a shop themselves.</h3>
+          <p class="tier-price">$499<small>/month</small></p><ul class="tier-list"><li>Coaching on all 4 ways to sell</li><li>Weekly automated coaching: what is working, what is not, what is next</li><li>Shop protection alerts and seller playbooks</li><li>Margin and pricing calculator, AI chat support</li><li>1 seat included. Extra seats $99/month each, up to 2</li></ul><a class="btn primary" href="https://academy.jungleestudios.com/#/brand" target="_blank" rel="noopener">Start with Core <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        </div>
+        <div class="card card--featured" style="display:flex; flex-direction:column;">
+          <div class="num" style="font-family: var(--font-mono); color: var(--color-coral); font-size: 0.74rem; letter-spacing: 0.18em; font-weight: 600; margin-bottom: 10px; text-transform: uppercase;">Academy Pro</div>
+          <h3>For brands with a shop pushing to scale.</h3>
+          <p class="tier-price">$999<small>/month</small></p><ul class="tier-list"><li>Everything in Core</li><li>Advanced diagnostics: campaigns, creative, per-product profitability</li><li>GMV Max tooling and paid-ads coaching, organic first</li><li>Creator matchmaking and growth tools</li><li>3 seats included. Extra seats $79/month each</li></ul><a class="btn primary" href="https://academy.jungleestudios.com/#/brand" target="_blank" rel="noopener">Start with Pro <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        </div>
+        <div class="card" style="display:flex; flex-direction:column;">
+          <div class="num" style="font-family: var(--font-mono); color: var(--color-teal); font-size: 0.74rem; letter-spacing: 0.18em; font-weight: 600; margin-bottom: 10px; text-transform: uppercase;">Junglee Managed Services</div>
+          <h3>For brands that want our team building the channel with them.</h3>
+          <p class="tier-price">$7,500<small>/month + 5% of shop GMV</small></p><ul class="tier-list"><li>Run with you by JT and the Junglee team</li><li>Everything in Academy Pro: your dashboard, lessons and AI coaching</li><li>Shop setup, listings and storefront optimization</li><li>Full affiliate management, built for your brand</li><li>Campaign calendar, promotions and ads</li><li>Content and LIVE playbooks, reporting and team training</li><li>12-month program with a 90-day review</li></ul><a class="btn primary" href="https://calendar.app.google/wNeddQ4QkH4hKmYS8" target="_blank" rel="noopener">Book a strategy call <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a href="/brands#what-we-do" style="margin-top:12px; font-size:0.9rem; font-weight:600; color: var(--color-teal);">See everything included</a>
+        </div>
+      </div>
+      <p style="margin-top: 24px; color: var(--color-ink-soft); font-size: 0.92rem; max-width: 70ch;">Core and Pro are billed monthly and you can cancel anytime. Core can upgrade to Pro in the app; Pro can move to Managed Services with a strategy call. Results depend on your category, products, inventory and the time your team puts in.</p>
+    </div>
+  </section>
+
+  <section class="section section-smoke reveal" id="brand-addons" data-audience-only="brand">
+    <div class="container">
+      <div class="kicker"><i></i> Add-on &amp; standalone services</div>
+      <h2>Want us to do one piece of the work?</h2>
+      <p class="lead" style="max-width: 64ch;">Add these to any plan, or start with one on its own.</p>
+      <div class="grid3" style="margin-top: 36px;">
+        <div class="card" style="display:flex; flex-direction:column;">
+          <div class="num" style="font-family: var(--font-mono); color: var(--color-coral); font-size: 0.74rem; letter-spacing: 0.18em; font-weight: 600; margin-bottom: 10px; text-transform: uppercase;">One-time</div>
+          <h3>Shop Setup &amp; Account Health</h3>
+          <p>We get your shop live, approved and in good standing: registration, verification, category approvals, violations and appeals.</p><p><strong>$3,000 one-time.</strong> Included with Managed Services.</p>
+        </div>
+        <div class="card" style="display:flex; flex-direction:column;">
+          <div class="num" style="font-family: var(--font-mono); color: var(--color-teal); font-size: 0.74rem; letter-spacing: 0.18em; font-weight: 600; margin-bottom: 10px; text-transform: uppercase;">Standalone</div>
+          <h3>Affiliate Management</h3>
+          <p>We design and run your affiliate program: creator research, outreach and briefs, samples, campaigns and weekly optimization. You own the program.</p><p><strong>$4,000/month + 5% of affiliate GMV.</strong> 6-month minimum. Included with Managed Services.</p>
+        </div>
+        <div class="card" style="display:flex; flex-direction:column;">
+          <div class="num" style="font-family: var(--font-mono); color: var(--color-coral); font-size: 0.74rem; letter-spacing: 0.18em; font-weight: 600; margin-bottom: 10px; text-transform: uppercase;">Add-on</div>
+          <h3>Content Creation</h3>
+          <p>Shoppable video and listing content made for your products.</p><p><strong>Listing content from $1,000 one-time. Social content from $4,500/month.</strong></p>
+        </div>
+        <div class="card" style="display:flex; flex-direction:column;">
+          <div class="num" style="font-family: var(--font-mono); color: var(--color-teal); font-size: 0.74rem; letter-spacing: 0.18em; font-weight: 600; margin-bottom: 10px; text-transform: uppercase;">Add-on</div>
+          <h3>Branded Live Selling w/Host Program</h3>
+          <p>8 branded LIVE shows a month with a trained host.</p><p><strong>$3,500/month + 5% of LIVE GMV.</strong></p>
+        </div>
+        <div class="card" style="display:flex; flex-direction:column;">
+          <div class="num" style="font-family: var(--font-mono); color: var(--color-coral); font-size: 0.74rem; letter-spacing: 0.18em; font-weight: 600; margin-bottom: 10px; text-transform: uppercase;">Add-on</div>
+          <h3>LIVE Specialist Support</h3>
+          <p>Set design, host selection, scripting, promotions and conversion support for the LIVE shows your team runs.</p><p><strong>$3,500/month + 7% commission.</strong></p>
+        </div>
+      </div>
+      <div class="actions" style="margin-top: 28px;"><a class="btn primary" href="/brands#capabilities">See service details <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+    </div>
+  </section>
+
+  <section class="section section-light reveal" id="brand-faq" data-audience-only="brand" style="padding: clamp(48px, 5vw, 72px) 0;">
+    <div class="container" style="max-width: 880px;">
+      <div class="kicker"><i></i> FAQ</div>
+      <h2 style="margin-bottom: 8px; font-size: clamp(1.4rem, 2.2vw, 1.75rem); line-height: 1.2;">Common questions from brands.</h2>
+      <p style="margin-bottom: 28px; color: var(--color-ink-soft); font-size: 0.95rem; line-height: 1.55;">What brands ask before they choose a plan.</p>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>Do we need a TikTok Shop to join?</summary>
+          <div class="faq-item__body"><p>Yes. The Academy opens once you add the Junglee app from the TikTok Seller Center App Store, which connects your shop. If you don&rsquo;t have a shop yet, our one-time Shop Setup &amp; Account Health service gets you live first.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>What is the difference between Core, Pro and Managed Services?</summary>
+          <div class="faq-item__body"><p>Core and Pro are self-managed: your team runs the shop with the Academy&rsquo;s daily moves, lessons and tools. Pro adds advanced diagnostics, ads coaching and creator growth tools. With Junglee Managed Services our team builds the channel with yours and trains your staff to run it.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>Who does the coaching?</summary>
+          <div class="faq-item__body"><p>JT and the Junglee team designed the program from the playbooks we built at TikTok Shop and with brands. Day-to-day coaching in Core and Pro is delivered by AI that analyzes the shop data you authorize. Managed Services also includes Junglee&rsquo;s team.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>Can my team use it?</summary>
+          <div class="faq-item__body"><p>Yes. Core includes 1 seat and Pro includes 3. You can add seats, give each person their own view, and assign lessons by role.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>Can we change or cancel?</summary>
+          <div class="faq-item__body"><p>Core and Pro are monthly and you can cancel anytime. Core can upgrade to Pro in the app. Pro can move to Managed Services after a strategy call.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>Do you guarantee sales?</summary>
+          <div class="faq-item__body"><p>No. Growth on TikTok Shop depends on your category, products, inventory, campaigns and the time your team puts in. The Academy shows you what to work on next, based on your own data.</p></div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-block cta-block--center reveal" id="brand-contact" data-audience-only="brand">
+    <div class="container">
+      <div class="cta-block__inner">
+        <div class="kicker"><i></i> Get Started</div>
+        <h2>Give your team a clear plan for TikTok Shop.</h2>
+        <p class="lead">Choose a plan and connect your shop, or talk to us about building the channel together.</p>
+        <div class="actions" style="justify-content:center;">
+          <a class="btn primary" href="#brand-plans">See plans <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          <a class="btn secondary" href="https://calendar.app.google/wNeddQ4QkH4hKmYS8" target="_blank" rel="noopener">Book a strategy call</a>
+        </div>
       </div>
     </div>
   </section>
@@ -980,7 +1134,7 @@
         <details class="faq-item">
           <summary>How long is the partnership?</summary>
           <div class="faq-item__body">
-            <p>Your first agency term is 30 days. During it, you work toward goals set for your starting level: posting, lessons, AI coach use, sales and account standing, and you can track them live in your dashboard. Creators who are producing and growing are offered an extension, and we want to work with you long term. If you&rsquo;re not extended, the agency link and your Academy access end.</p>
+            <p>Your first agency term is 2 months. During it, you work toward goals set for your starting level: posting, lessons, AI coach use, sales and account standing, and you can track them live in your dashboard. Creators who are producing and growing are offered an extension, and we want to work with you long term. If you&rsquo;re not extended, the agency link and your Academy access end. You can end the partnership at any time: email academy@jungleestudios.com from the email on your account, and we will release your agency link in TikTok. Your Academy access ends with it.</p>
           </div>
         </details>
 
@@ -994,7 +1148,7 @@
         <details class="faq-item">
           <summary>How long does application review take?</summary>
           <div class="faq-item__body">
-            <p>Applications are reviewed within 1–2 business days. Once you&rsquo;re approved and linked, your 30-day term starts and the Academy opens right away.</p>
+            <p>Applications are reviewed within 1–2 business days. Once you&rsquo;re approved and linked, your 2-month term starts and the Academy opens right away.</p>
           </div>
         </details>
       </div>
@@ -1007,7 +1161,7 @@
       <div class="cta-block__inner">
         <div class="kicker"><i></i> Get Started</div>
         <h2>Your TikTok earning era starts inside the Academy.</h2>
-        <p class="lead">Apply to join the Junglee Network, built for creators serious about scaling to pro. We review every application. Once you&rsquo;re linked, your 30-day term starts and the Academy opens right away.</p>
+        <p class="lead">Apply to join the Junglee Network, built for creators serious about scaling to pro. We review every application. Once you&rsquo;re linked, your 2-month term starts and the Academy opens right away.</p>
         <div class="actions" style="justify-content: center; flex-wrap: wrap; gap: 12px;">
           <a class="btn primary" href="https://academy.jungleestudios.com/#/apply" target="_blank" rel="noopener">Apply for access</a>
           <a class="btn secondary" href="https://academy.jungleestudios.com/#/login" target="_blank" rel="noopener">Member login</a>
@@ -1071,6 +1225,12 @@
           window.scrollTo({ top: 0, behavior: 'smooth' });
         });
       });
+
+      // Deep link: /academy#brands (or ?for=brands) opens the Brands view.
+      if (/^#brand/.test(location.hash) || /[?&]for=brands?/.test(location.search)) {
+        var bt = document.querySelector('[data-audience-tab="brand"]');
+        if (bt) { bt.click(); if (location.hash.length > 7 && document.querySelector(location.hash)) setTimeout(function(){ document.querySelector(location.hash).scrollIntoView(); }, 50); }
+      }
 
       // (Brand notify form removed — brand side now uses cinematic teaser + book-a-call CTA only)
 

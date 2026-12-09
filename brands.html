@@ -523,6 +523,8 @@
     @media (max-width: 1100px) { #capabilities .service-block > .svc { flex-basis: calc((100% - 16px) / 2); } }
     @media (max-width: 760px) { #capabilities .service-block > .svc { flex-basis: 100%; } }
     #start .start-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 24px; }
+    @media (min-width: 1000px){ #brand-academy .tiers-3 { grid-template-columns: repeat(3, 1fr); } }
+    #brand-academy .svc-head { flex-wrap: wrap; gap: 8px; }
     #start .academy-soon { display: flex; align-items: center; justify-content: center; gap: 14px; flex-wrap: wrap; margin: 28px auto 0; padding: 16px 22px; border: 1px dashed rgba(30,164,164,0.45); border-radius: var(--radius-lg); background: rgba(30,164,164,0.05); text-align: center; }
     #start .academy-soon p { margin: 0; color: var(--color-text-secondary); font-size: 0.98rem; }
     #start .academy-soon strong { color: var(--color-ink); }
@@ -786,10 +788,7 @@
       <div class="start-actions">
         <a class="btn" href="#what-we-do">Junglee Managed Services &rarr;</a>
         <a class="btn" href="#capabilities">Standalone &amp; one-time services &rarr;</a>
-      </div>
-      <div class="academy-soon">
-        <span class="academy-soon__chip">Coming soon</span>
-        <p><strong>Junglee Academy for Brands.</strong> Self-managed plans for teams that want to run TikTok Shop themselves, with our playbooks, step-by-step training, and the Junglee Academy dashboard.</p>
+        <a class="btn" href="#brand-academy">Run it yourselves: Junglee Brand Academy &rarr;</a>
       </div>
     </div>
   </section>
@@ -1089,6 +1088,82 @@
   </section>
 
   <!-- YOUR FIRST 12 MONTHS — replaces "How we work" + "How we engage" -->
+  <section class="section section-light reveal" id="brand-academy">
+    <div class="container">
+      <div class="kicker"><i></i> Junglee Brand Academy</div>
+      <h2>Prefer to run TikTok Shop yourselves? Do it with a plan built from your shop's numbers.</h2>
+      <p class="lead">Junglee Brand Academy is the self-managed option. Your team connects your TikTok Shop, and the Academy turns your sales, products and orders into clear next steps, short lessons and tools. It is a TikTok-approved app. Designed by JT and the Junglee team. Delivered by AI.</p>
+
+      <div class="service-block" style="margin-top: 36px;">
+        <div class="svc stagger-item" style="display: flex; flex-direction: column;">
+          <div class="svc-head"><span class="num">Every day</span><span class="badge" style="background: rgba(30,164,164,0.10); color: var(--color-teal);">Home</span></div>
+          <h3>Know what to do next.</h3>
+          <p>Daily moves built from your own shop data, across all 4 ways to sell on TikTok Shop: ShopTab, Video, LIVE and Affiliate.</p>
+          <ul>
+            <li>Sales by channel, and where the shop is strong or thin</li>
+            <li>Shop health and policy thresholds, before a score drops</li>
+            <li>Take-home after fees, not only GMV</li>
+          </ul>
+        </div>
+        <div class="svc stagger-item" style="display: flex; flex-direction: column;">
+          <div class="svc-head"><span class="num">Every week</span><span class="badge" style="background: rgba(255,95,80,0.10); color: var(--color-coral);">Content &amp; lessons</span></div>
+          <h3>Train the team that runs it.</h3>
+          <p>Short lessons with a task at the end, and a Video Kit that writes hooks, scripts and shot lists for your own products.</p>
+          <ul>
+            <li>Playbooks by growth phase, from setup to scaling</li>
+            <li>Seats and views for marketing, ecommerce and finance</li>
+            <li>An AI coach that answers from your shop's data</li>
+          </ul>
+        </div>
+      </div>
+
+      <h3 style="margin: 44px 0 0;">3 ways to work with Junglee.</h3>
+      <div class="service-block tiers-3" style="margin-top: 18px;">
+        <div class="svc stagger-item" style="display: flex; flex-direction: column;">
+          <div class="svc-head"><span class="num">Academy Core</span><span class="badge" style="background: rgba(30,164,164,0.10); color: var(--color-teal);">$499/mo</span></div>
+          <h3>For brands launching or running a shop themselves.</h3>
+          <ul style="margin-bottom:20px;">
+            <li>Coaching on all 4 ways to sell</li>
+            <li>Weekly automated coaching: what is working, what is not, what is next</li>
+            <li>Shop protection alerts and seller playbooks</li>
+            <li>Margin and pricing calculator, AI chat support</li>
+            <li>1 seat included. Extra seats $99/month each, up to 2</li>
+          </ul>
+          <a class="btn" href="https://academy.jungleestudios.com/#/brand" style="margin-top:auto; align-self:flex-start;">Start with Core &rarr;</a>
+        </div>
+        <div class="svc stagger-item" style="display: flex; flex-direction: column;">
+          <div class="svc-head"><span class="num">Academy Pro</span><span class="badge" style="background: rgba(255,95,80,0.10); color: var(--color-coral);">$999/mo</span></div>
+          <h3>For brands with a shop pushing to scale.</h3>
+          <ul style="margin-bottom:20px;">
+            <li>Everything in Core</li>
+            <li>Advanced diagnostics: campaigns, creative, per-product profitability</li>
+            <li>GMV Max tooling and paid-ads coaching, organic first</li>
+            <li>Creator matchmaking and growth tools</li>
+            <li>3 seats included. Extra seats $79/month each</li>
+          </ul>
+          <a class="btn" href="https://academy.jungleestudios.com/#/brand" style="margin-top:auto; align-self:flex-start;">Start with Pro &rarr;</a>
+        </div>
+        <div class="svc stagger-item" style="display: flex; flex-direction: column;">
+          <div class="svc-head"><span class="num">Junglee Managed Services</span><span class="badge" style="background: rgba(22,24,28,0.08); color: var(--color-ink);">$7,500/mo + 5% of shop GMV</span></div>
+          <h3>For brands that want our team building the channel with them.</h3>
+          <ul style="margin-bottom:20px;">
+            <li>Run with you by JT and the Junglee team</li>
+            <li>Everything in Academy Pro: your dashboard, lessons and AI coaching</li>
+            <li>Shop setup, listings and storefront optimization</li>
+            <li>Full affiliate management, built for your brand</li>
+            <li>Campaign calendar, promotions and ads</li>
+            <li>Content and LIVE playbooks, reporting and team training</li>
+            <li>12-month program with a 90-day review</li>
+          </ul>
+          <a class="btn" href="#what-we-do" style="margin-top:auto; align-self:flex-start;">See what's included &rarr;</a>
+        </div>
+      </div>
+
+      <p class="lead" style="margin-top: 28px; font-size: 1rem;"><strong>How it starts.</strong> Choose a plan, then add the Junglee app from the TikTok Seller Center App Store. Connecting your shop is what opens the Academy, so it is for brands with a TikTok Shop. Monthly billing, cancel anytime. Results depend on your category, products, inventory and the time your team puts in. Academy plans can move up at any time: Core to Pro in the app, and Pro to Managed Services with a strategy call.</p>
+      <p class="lead" style="margin-top: 14px; font-size: 1rem;"><strong>Need hands-on help with one piece?</strong> Add-on and standalone services work with any of the 3: Shop Setup &amp; Account Health, Affiliate Management, Content Creation, Branded Live Selling and LIVE Specialist Support. <a href="#capabilities">See add-on &amp; standalone services</a>.</p>
+    </div>
+  </section>
+
   <section class="section section-light reveal" id="first-12-months">
     <div class="container">
       <div class="kicker"><i></i> Your first 12 months</div>
