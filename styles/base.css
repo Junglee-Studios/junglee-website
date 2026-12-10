@@ -3095,3 +3095,7 @@ footer#site-footer { padding: 16px 0 14px; }
    the two read as one block instead of leaving a double gap. */
 .cta-block:not(.cta-block--teal):has(+ footer#site-footer),
 .cta-block:not(.cta-block--teal):has(+ * + footer#site-footer) { padding-bottom: clamp(28px, 3vw, 40px); }
+
+/* Two Academy links in the menu: keep each on one line and tighten the gap on narrower desktops. */
+.navlinks a { white-space: nowrap; }
+@media (max-width: 1180px) { .navlinks { gap: 16px; } .navlinks a:not(.btn) { font-size: 0.9rem; } .brand-suffix { display: none; } }
