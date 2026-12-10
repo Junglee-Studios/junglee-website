@@ -130,7 +130,7 @@
     /* Brand hero stays centered, single column */
     .hero--academy.hero--brand .hero-grid { display: block; text-align: center; max-width: min(960px, 100%); margin: 0 auto; }
     .hero--academy.hero--brand .hero-text { text-align: center; }
-    .hero--academy.hero--brand .lead { margin-left: auto; margin-right: auto; max-width: 78ch; text-wrap: balance; }
+    .hero--academy.hero--brand .lead { margin-left: auto; margin-right: auto; max-width: none; text-wrap: pretty; }
     .hero--academy.hero--brand .actions { justify-content: center; }
 
     /* ===== Phone-frame hero visual =====
@@ -801,6 +801,8 @@
     #brand-plans .card h3, #brand-addons .card h3 { color: var(--color-ink); }
     #brand-plans .card p, #brand-addons .card p { color: var(--color-text-secondary); }
     #brand-plans .card--featured { border: 2px solid var(--color-coral); }
+    #brand-plans .card--managed { border: 2px solid var(--color-teal); }
+    .tier-flag { align-self: flex-start; font-family: var(--font-mono); font-size: 0.66rem; letter-spacing: 0.14em; text-transform: uppercase; font-weight: 700; padding: 4px 10px; border-radius: 999px; margin-bottom: 12px; color: #fff; }
   </style>
 
   <section class="section section-light reveal" data-audience-only="brand">
@@ -864,16 +866,19 @@
       <p class="lead" style="max-width: 64ch;">Two self-managed plans powered by AI coaching, and one program where JT and the Junglee team build the channel with you, with the AI coaching included. You can move up at any time.</p>
       <div class="grid3" style="margin-top: 36px;">
         <div class="card" style="display:flex; flex-direction:column;">
+          <span class="tier-flag" style="background: var(--color-charcoal);">Self-managed</span>
           <div class="num" style="font-family: var(--font-mono); color: var(--color-teal); font-size: 0.74rem; letter-spacing: 0.18em; font-weight: 600; margin-bottom: 10px; text-transform: uppercase;">Academy Core</div>
           <h3>For brands launching or running a shop themselves.</h3>
           <p class="tier-price">$499<small>/month</small></p><ul class="tier-list"><li>Coaching on all 4 ways to sell</li><li>Weekly automated coaching: what is working, what is not, what is next</li><li>Shop protection alerts and seller playbooks</li><li>Margin and pricing calculator, AI chat support</li><li>1 seat included. Extra seats $99/month each, up to 2</li></ul><a class="btn primary" href="https://academy.jungleestudios.com/#/brand" target="_blank" rel="noopener">Start with Core <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
         </div>
         <div class="card card--featured" style="display:flex; flex-direction:column;">
+          <span class="tier-flag" style="background: var(--color-coral);">Self-managed, built to scale</span>
           <div class="num" style="font-family: var(--font-mono); color: var(--color-coral); font-size: 0.74rem; letter-spacing: 0.18em; font-weight: 600; margin-bottom: 10px; text-transform: uppercase;">Academy Pro</div>
           <h3>For brands with a shop pushing to scale.</h3>
           <p class="tier-price">$999<small>/month</small></p><ul class="tier-list"><li>Everything in Core</li><li>Advanced diagnostics: campaigns, creative, per-product profitability</li><li>GMV Max tooling and paid-ads coaching, organic first</li><li>Creator matchmaking and growth tools</li><li>3 seats included. Extra seats $79/month each</li></ul><a class="btn primary" href="https://academy.jungleestudios.com/#/brand" target="_blank" rel="noopener">Start with Pro <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
         </div>
-        <div class="card" style="display:flex; flex-direction:column;">
+        <div class="card card--managed" style="display:flex; flex-direction:column;">
+          <span class="tier-flag" style="background: var(--color-teal);">Full service with our team</span>
           <div class="num" style="font-family: var(--font-mono); color: var(--color-teal); font-size: 0.74rem; letter-spacing: 0.18em; font-weight: 600; margin-bottom: 10px; text-transform: uppercase;">Junglee Managed Services</div>
           <h3>For brands that want our team building the channel with them.</h3>
           <p class="tier-price">$7,500<small>/month + 5% of shop GMV</small></p><ul class="tier-list"><li>Run with you by JT and the Junglee team</li><li>Everything in Academy Pro: your dashboard, lessons and AI coaching</li><li>Shop setup, listings and storefront optimization</li><li>Full affiliate management, built for your brand</li><li>Campaign calendar, promotions and ads</li><li>Content and LIVE playbooks, reporting and team training</li><li>12-month program with a 90-day review</li></ul><a class="btn primary" href="https://calendar.app.google/wNeddQ4QkH4hKmYS8" target="_blank" rel="noopener">Book a strategy call <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a href="/brands#what-we-do" style="margin-top:12px; font-size:0.9rem; font-weight:600; color: var(--color-teal);">See everything included</a>
@@ -1134,7 +1139,7 @@
         <details class="faq-item">
           <summary>How long is the partnership?</summary>
           <div class="faq-item__body">
-            <p>Your first agency term is 2 months. During it, you work toward goals set for your starting level: posting, lessons, AI coach use, sales and account standing, and you can track them live in your dashboard. Creators who are producing and growing are offered an extension, and we want to work with you long term. If you&rsquo;re not extended, the agency link and your Academy access end. You can end the partnership at any time: email academy@jungleestudios.com from the email on your account, and we will release your agency link in TikTok. Your Academy access ends with it.</p>
+            <p>Your first agency term is 2 months. During it, you work toward goals set for your starting level: posting, lessons, AI coach use, sales and account standing, and you can track them live in your dashboard. Creators who are producing and growing are offered an extension, and we want to work with you long term. If you&rsquo;re not extended, the agency link and your Academy access end. You can end the partnership at any time: open TikTok, go to your Partnerships page, open your link with Junglee Studios and send an unlink request. We are notified, release your agency link in TikTok Partner Center, and your Academy access ends with it.</p>
           </div>
         </details>
 
