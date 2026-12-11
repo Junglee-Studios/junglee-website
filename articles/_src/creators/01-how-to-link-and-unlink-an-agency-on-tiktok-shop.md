@@ -1,8 +1,8 @@
 # How do you link an agency on TikTok Shop, and how do you unlink?
 
-**Search description (max 155 characters):** Link a TikTok Shop agency from Profile, Inbox, Monetization in TikTok. Unlink by sending an unlink request from your Partnerships page. Steps inside.
+**Search description (max 155 characters):** Link or unlink a TikTok Shop agency from Profile, Inbox, Monetization in TikTok. Open the linking request to accept it or to send an unlink request.
 
-**Short answer:** To link, open TikTok, go to Profile, then Inbox, then Monetization, and open the account linking request from the agency. Review the dates and commission split, tick both boxes, tap Accept, then Link. To unlink, send an unlink request from your Partnerships page and the agency releases the link.
+**Short answer:** To link, open TikTok, go to Profile, then Inbox, then Monetization, and open the account linking request from the agency. Review the dates and commission split, read and tick each box, tap Accept, then Link. To unlink, open the same request and tap the unlink request button. The agency then releases the link.
 
 ## What linking means
 
@@ -18,7 +18,7 @@ Accepting does 2 things. It gives the agency access to your TikTok Shop data so 
 4. Select Monetization.
 5. Open the account linking request from the agency. Ours reads "Account Linking Request from Junglee Studios".
 6. Review the details. Check the start and end dates and the commission split.
-7. Tick both boxes. One confirms you are sharing your data. The other confirms you are sharing commission.
+7. Read every box you are asked to check, then tick them. There can be 2 or 3. They confirm things like sharing your data and sharing commission with the agency.
 8. Tap Accept, then tap Link to confirm.
 
 If something looks wrong, tap Decline instead. Nothing changes on your account when you decline.
@@ -33,17 +33,20 @@ Do not leave a request sitting. TikTok's guide says requests can expire if you d
 
 ## How to unlink from an agency
 
-1. Open TikTok and go to your Partnerships page.
-2. Tap View details on the linked agency.
-3. Tap Send Unlink Request.
-4. Select your reason.
-5. Wait for the agency to release the link. The agency does this in TikTok Partner Center.
+You unlink from the same place you linked.
+
+1. Open TikTok and go to your Profile.
+2. Tap Inbox, then select Monetization.
+3. Open the account linking request from the agency.
+4. Tap the unlink request button.
+5. Select your reason.
+6. Wait for the agency to release the link. The agency does this in TikTok Partner Center.
 
 If the agency declines, you get a notification and can send the request again. TikTok's guide says a second unlink request is approved automatically within 7 days.
 
 ## Extensions and fee changes
 
-An agency can ask to extend the link or change the commission split. Both arrive the same way, on your Partnerships page or in notifications. Check the new end date or the new percentage, then tap Accept or Decline.
+An agency can ask to extend the link or change the commission split. Both arrive in the same place: Profile, Inbox, Monetization. Check the new end date or the new percentage, then tap Accept or Decline.
 
 ## Common questions
 
@@ -57,10 +60,10 @@ No. You can tap Decline.
 
 ## How Junglee Creator Academy helps
 
-Junglee Creator Academy comes from Junglee Studios, a TikTok Shop partner agency, and is for approved TikTok Shop creators with 5,000+ followers. No subscription. Our fee is 20% of your TikTok Shop commission. You keep 80%. Your first agency term with Junglee is 2 months and you can end it at any time.
+Junglee Creator Academy comes from Junglee Studios, a TikTok Shop partner agency, and is for approved TikTok Shop creators with 5,000+ followers. No subscription. Our fee is 20% of your TikTok Shop commission. You keep 80%. Your first agency term with Junglee is 2 months and you can end it at any time. If we both agree to continue, we send an extension request for a further 10 months, and after that a renewal request each year. Each one only takes effect when you accept it in TikTok.
 
 Apply at jungleestudios.com/creator-academy
 
 ## For JT to verify
 
-- Confirmed by JT on 2026-12-10: the 7-day expiry of link requests, automatic approval of a second unlink request within 7 days, and the path Profile, Inbox, Monetization.
+- Confirmed by JT on 2026-12-10 and 2026-12-11: the 7-day expiry of link requests, automatic approval of a second unlink request within 7 days, the path Profile, Inbox, Monetization for both linking and unlinking, that there can be 2 or 3 boxes, and the term wording (2 months, then a 10-month extension, then yearly renewals).
