@@ -1,4 +1,6 @@
 # TikTok Shop seller fees explained: what a US brand actually pays
+Status: approved
+Date: 2026-12-11
 
 **Search description (max 155 characters):** What US brands pay to sell on TikTok Shop: a 6% referral fee in most categories, plus creator commission, ads, shipping and returns. And when you get paid.
 
