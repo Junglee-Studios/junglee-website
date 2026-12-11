@@ -55,7 +55,7 @@ You can see which settlement period applies to your shop in Seller Center under 
 
 **Is creator commission charged on top of the referral fee?** Yes. They are separate lines. The referral fee goes to TikTok, and commission goes to the creator who drove the sale.
 
-**Do I pay commission on orders that come from ads?** If you set a Shop Ads commission rate, that rate applies to orders generated from ads. If you do not set one, ad-driven orders use the standard commission rate.
+**Do I pay commission on orders that come from ads?** If you set a Shop Ads commission rate, that rate applies to orders generated from ads. If you do not set one, ad-driven orders use the standard commission rate. On the ad spend itself, you can set a return target so the sales the ads generate pay for the ads.
 
 ## How Junglee helps
 
