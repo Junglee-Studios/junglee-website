@@ -43,7 +43,7 @@ No. You can be a TikTok Shop creator without one. An agency is worth it only if 
 ## Common questions
 
 **Can I leave an agency?**
-Yes. You send an unlink request from your Partnerships page. Check your written agreement for any terms on ending early.
+Yes. In TikTok, go to Profile, Inbox, then Monetization, open the account linking request from the agency and tap the unlink request button. Check your written agreement for any terms on ending early.
 
 **Can an agency change its fee later?**
 It can send a new fee request. It only applies if you accept it.
