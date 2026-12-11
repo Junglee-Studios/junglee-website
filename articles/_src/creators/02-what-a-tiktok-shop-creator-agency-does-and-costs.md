@@ -24,7 +24,7 @@ Services vary a lot. Common ones are:
 
 The usual cost is a commission split. The agency states the percentage in its link request, and you see it before you accept. Nothing is taken unless you accept.
 
-There is no single standard rate. Splits differ between agencies, so compare the percentage with what you get for it. [VERIFY: whether TikTok sets any limit on the split an agency can request]
+There is no single standard rate, and TikTok does not set a limit on the split an agency can ask for. Splits differ between agencies, so compare the percentage with what you get for it.
 
 Some agencies may also charge for other things, such as courses or a share of other income. Ask directly and get the answer in writing.
 
@@ -48,21 +48,25 @@ Yes. In TikTok, go to Profile, Inbox, then Monetization, open the account linkin
 **Can an agency change its fee later?**
 It can send a new fee request. It only applies if you accept it.
 
-**Can I link with 2 agencies at once?**
-[VERIFY: whether TikTok allows more than 1 agency link at a time] Ask before you accept a second request.
+**Can I link with 2 agencies at once?** No. TikTok only lets you be linked to 1 agency at a time. To move to a different agency, unlink from the current one first.
 
 ## How Junglee Creator Academy helps
 
-Junglee Studios is a TikTok Shop partner agency, and Junglee Creator Academy is our program for approved TikTok Shop creators with 5,000+ followers. No subscription. Our fee is 20% of your TikTok Shop commission. You keep 80%. On other income, Junglee takes no fee, the first term is 2 months and you can end it at any time. Designed by JT and the Junglee team. Delivered by AI.
+Junglee Studios is a TikTok Shop partner agency, and Junglee Creator Academy is what our creators get when they link with us. It is an app built on your own TikTok Shop data:
+
+- **3 moves every day.** What to post, which product to push and when, based on your own sales and videos.
+- **A path from L0 to above L5.** Goals, lessons and a posting plan for the level you are at now.
+- **A Video Kit.** Pick a product from your showcase and get hooks, a script and captions for it.
+- **Your numbers in one place.** What you earned, which videos sold and which products are worth your time.
+- **An AI coach.** Ask why a video did not sell or what to try next, any time.
+
+Designed by JT and the Junglee team. Delivered by AI. It is for approved TikTok Shop creators with 5,000+ followers.
+
+No subscription. Our fee is 20% of your TikTok Shop commission. You keep 80%. On other income, Junglee takes no fee. The first term is 2 months and you can end it at any time.
 
 Apply at jungleestudios.com/creator-academy
 
 ## For JT to verify
 
-- [VERIFY] Whether TikTok sets any limit on the commission split an agency can request. No source found.
-- [VERIFY] Whether a creator can be linked to more than 1 agency at a time. No source found.
-- The list of "what agencies commonly do" is general industry description, not from a TikTok source. Check you are comfortable with each item.
-- "Nothing is taken unless you accept" and "it only applies if you accept it" are based on TikTok's linking article (knowledge_id 4011666679007022, updated 09/26/2024).
-- "Some agencies may also charge for other things" is a general caution, not a sourced fact.
-- The quote "for the support they provide to you" is from the same TikTok article.
-- The Junglee section has 5 short sentences because the fixed fee wording takes 3. Trim if you want it shorter.
+- Confirmed by JT on 2026-12-11: TikTok sets no limit on the commission split, and a creator can be linked to only 1 agency at a time.
+- The list of "what agencies commonly do" is a general description, not from a TikTok source.
