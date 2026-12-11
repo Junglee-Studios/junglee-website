@@ -16,7 +16,7 @@ Someone who searches arrives with intent, while someone scrolling the feed is on
 
 A shoppable video is a normal TikTok video with a product link attached. The viewer taps the product and checks out without leaving the app.
 
-**Best for:** products that demonstrate well in a few seconds.
+**Best for:** products that demonstrate well in a few seconds. Video is also great for product discovery: people come across products they were not searching for.
 
 ## 3. LIVE: real-time selling
 
@@ -55,20 +55,20 @@ No. Listings and Affiliate come first for most brands. Add Video and LIVE as you
 It depends on your category, price and content. Your own Seller Center data will show the split by channel.
 
 **Where do ads fit?**
-Ads are not a 5th channel. They put more viewers in front of listings, videos and LIVEs that already sell.
+Ads are not a 5th channel. They put more viewers in front of listings, videos and LIVEs that already sell. Most brands add ads after organic sales are growing, though some turn them on from the start.
 
 ## How Junglee helps
 
-Most shops lean on 1 or 2 of the 4 ways to sell. Junglee Brand Academy shows you which, and what to do about it:
+Junglee Brand Academy shows you how to use all 4 ways to sell, and where your own shop is leaning too hard on 1 or 2:
 
 - **Sales by channel.** See how much comes from ShopTab, Video, LIVE and Affiliate for your own shop.
 - **A growth map.** Every growth area scored from your own data, so you know where the shop is thin.
 - **Daily moves.** Next steps each day, built from your shop's numbers.
-- **Playbooks for each channel.** Short lessons by growth phase, each ending with a task to do in the shop.
+- **Playbooks for every channel.** Short lessons on ShopTab, Video, LIVE and Affiliate, each ending with a task to do in the shop.
 
 Designed by JT and the Junglee team. Delivered by AI. Junglee Brand Academy is for brands with a TikTok Shop, and it opens once you connect your shop.
 
-Academy Core is $499/month and Academy Pro is $999/month, billed monthly, cancel anytime. Prefer our team working on the shop with you? Junglee Managed Services is $7,500/month + 5% of shop GMV.
+Prefer our team working on the shop with you? Ask about Junglee Managed Services.
 
 See plans at jungleestudios.com/brand-academy
 
