@@ -54,7 +54,7 @@ GMV Max works best when the shop is ready for it. Junglee Brand Academy helps yo
 
 Designed by JT and the Junglee team. Delivered by AI. Junglee Brand Academy is for brands with a TikTok Shop, and it opens once you connect your shop.
 
-Academy Core is $499/month and Academy Pro is $999/month, billed monthly, cancel anytime. Prefer our team working on the shop with you? Junglee Managed Services is $7,500/month + 5% of shop GMV.
+Prefer our team working on the shop with you? Ask about Junglee Managed Services.
 
 See plans at jungleestudios.com/brand-academy
 
