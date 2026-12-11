@@ -9,9 +9,10 @@ Source files live in articles/_src/creators/ and articles/_src/brands/. Each one
   # Title
   **Search description (max 155 characters):** ...
   **Short answer:** ...
-Optional lines right under the title:  Date: 2026-12-15   and   Author: Name
+Lines right under the title:  Status: approved   (required to publish; set only after JT approves the article)
+                               Date: 2026-12-15   and   Author: Name   (optional)
 Everything from "## For JT to verify" down is never published.
-An article that still contains a [VERIFY ...] note is NOT built unless --preview is passed: facts must be confirmed first.
+An article is published only when it has "Status: approved" AND no [VERIFY ...] note left. --preview builds everything else as hidden drafts.
 """
 import html, json, pathlib, re, sys, datetime
 
@@ -60,12 +61,13 @@ def parse(path, aud):
     date = re.search(r"^Date:\s*(\d{4}-\d{2}-\d{2})\s*$", text, re.M)
     author = re.search(r"^Author:\s*(.+)$", text, re.M)
     body = text
-    for pat in (r"^# .+$", r"^\*\*Search description[^:]*:\*\*.*$", r"^\*\*Short answer:\*\*.*$", r"^Date:.*$", r"^Author:.*$"):
+    approved = bool(re.search(r"^Status:\s*approved\s*$", text, re.M | re.I))
+    for pat in (r"^# .+$", r"^\*\*Search description[^:]*:\*\*.*$", r"^\*\*Short answer:\*\*.*$", r"^Date:.*$", r"^Author:.*$", r"^Status:.*$"):
         body = re.sub(pat, "", body, count=1, flags=re.M)
     slug = re.sub(r"^\d+-", "", path.stem)
     return dict(aud=aud, slug=slug, title=title, desc=(desc.group(1).strip() if desc else "")[:158], short=short.group(1).strip() if short else "",
                 body=body.strip(), date=date.group(1) if date else datetime.date.fromtimestamp(path.stat().st_mtime).isoformat(),
-                author=author.group(1).strip() if author else AUTHOR, draft="[VERIFY" in text, order=path.stem)
+                author=author.group(1).strip() if author else AUTHOR, draft=("[VERIFY" in text) or not approved, order=path.stem)
 
 HEAD = """<!doctype html>
 <html lang="en">
@@ -218,7 +220,7 @@ def main():
         for f in sorted((SRC / aud).glob("*.md")):
             a = parse(f, aud)
             if a["draft"] and not PREVIEW:
-                print("skipped (has [VERIFY] notes):", f.name); continue
+                print("not published (not approved yet, or has [VERIFY] notes):", f.name); continue
             arts.append(a)
     arts.sort(key=lambda a: (a["date"], a["order"]), reverse=True)
     for old in OUT.glob("*.html"): old.unlink()

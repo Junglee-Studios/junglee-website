@@ -60,7 +60,16 @@ Start with a few that fit your niche and learn which sell. Add more once you hav
 
 ## How Junglee Creator Academy helps
 
-Junglee Creator Academy is for approved TikTok Shop creators with 5,000+ followers. This guide covers the general method. The Academy applies it to your own TikTok Shop data, so you can see which of your products and videos bring orders. Designed by JT and the Junglee team. Delivered by AI.
+Picking products is where most creators guess. Junglee Creator Academy replaces the guess with your own data:
+
+- **Product research.** Look up any product with TikTok-wide sales and creator data.
+- **A top list for your niche.** Products picked for your audience, refreshed as trends move.
+- **What already sells for you.** See which of your videos and products earned, so your next pick builds on a winner.
+- **A Video Kit.** Pick a product from your showcase and get hooks, a script and captions for it.
+
+Designed by JT and the Junglee team. Delivered by AI. Junglee Creator Academy is for approved TikTok Shop creators with 5,000+ followers.
+
+No subscription. Our fee is 20% of your TikTok Shop commission. You keep 80%. On other income, Junglee takes no fee. The first term is 2 months and you can end it at any time.
 
 Apply at jungleestudios.com/creator-academy
 

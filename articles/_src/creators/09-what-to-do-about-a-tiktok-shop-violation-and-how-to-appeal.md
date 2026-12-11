@@ -73,7 +73,16 @@ The appeal is filed from your own account. [VERIFY: whether a linked agency can 
 
 ## How Junglee Creator Academy helps
 
-Junglee Creator Academy is for approved TikTok Shop creators with 5,000+ followers. It covers the rules that keep an account safe and how to prepare an appeal, alongside your own account data. Designed by JT and the Junglee team. Delivered by AI.
+A violation is easier to handle when you know the rules before you post. Junglee Creator Academy helps you stay ahead of them:
+
+- **Account safety lessons.** Plain-English lessons on what gets flagged, how appeals work and how to protect your account.
+- **Kept current.** We review TikTok's rules and policies every week and update lessons when something changes.
+- **An AI coach.** Ask how a rule applies to a video before you post it.
+- **Your account standing in view.** Good standing is one of the goals tracked for your level.
+
+Designed by JT and the Junglee team. Delivered by AI. Junglee Creator Academy is for approved TikTok Shop creators with 5,000+ followers.
+
+No subscription. Our fee is 20% of your TikTok Shop commission. You keep 80%. On other income, Junglee takes no fee. The first term is 2 months and you can end it at any time.
 
 Apply at jungleestudios.com/creator-academy
 

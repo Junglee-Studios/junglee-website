@@ -1,4 +1,6 @@
 # How do you link an agency on TikTok Shop, and how do you unlink?
+Status: approved
+Date: 2026-12-11
 
 **Search description (max 155 characters):** Link or unlink a TikTok Shop agency from Profile, Inbox, Monetization in TikTok. Open the linking request to accept it or to send an unlink request.
 
@@ -60,7 +62,16 @@ No. You can tap Decline.
 
 ## How Junglee Creator Academy helps
 
-Junglee Creator Academy comes from Junglee Studios, a TikTok Shop partner agency, and is for approved TikTok Shop creators with 5,000+ followers. No subscription. Our fee is 20% of your TikTok Shop commission. You keep 80%. Your first agency term with Junglee is 2 months and you can end it at any time. If we both agree to continue, we send an extension request for a further 10 months, and after that a renewal request each year. Each one only takes effect when you accept it in TikTok.
+When you link with Junglee Studios, the linking itself is the easy part. Junglee Creator Academy is what opens once you are linked:
+
+- **Your term, in plain view.** Your dashboard shows your agency term, the days left and the goals for your level, so an extension request is never a surprise.
+- **3 moves every day.** What to post, which product to push and when, based on your own sales and videos.
+- **A path from L0 to above L5.** Goals, lessons and a posting plan for the level you are at now.
+- **An AI coach.** Ask what to do next at any time.
+
+Designed by JT and the Junglee team. Delivered by AI. Junglee Creator Academy is for approved TikTok Shop creators with 5,000+ followers.
+
+No subscription. Our fee is 20% of your TikTok Shop commission. You keep 80%. On other income, Junglee takes no fee. The first term is 2 months and you can end it at any time. If we both agree to continue, we send an extension request for a further 10 months, and after that a renewal request each year. Each one only takes effect when you accept it in TikTok.
 
 Apply at jungleestudios.com/creator-academy
 

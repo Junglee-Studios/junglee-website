@@ -55,7 +55,16 @@ TikTok says accounts bound to a seller's shop as Official or Marketing creators 
 
 ## How Junglee Creator Academy helps
 
-Junglee Creator Academy is for approved TikTok Shop creators with 5,000+ followers, so it starts where the pilot program ends. It uses your own TikTok Shop data to show what to work on next. Designed by JT and the Junglee team. Delivered by AI.
+Junglee Creator Academy is built for creators who have reached 5,000 followers and want to make the full program pay off:
+
+- **A path from L0 to above L5.** Once you are in, it shows your level, your goal and the next steps to move up.
+- **A posting plan for your level.** Built from your own posting and sales patterns, with TikTok's standard as the floor.
+- **3 moves every day.** What to post, which product to push and when, from your own data.
+- **Lessons that fit where you are.** Short, hands-on lessons that end with something to do right away.
+
+Designed by JT and the Junglee team. Delivered by AI. Junglee Creator Academy is for approved TikTok Shop creators with 5,000+ followers.
+
+No subscription. Our fee is 20% of your TikTok Shop commission. You keep 80%. On other income, Junglee takes no fee. The first term is 2 months and you can end it at any time.
 
 Apply at jungleestudios.com/creator-academy
 

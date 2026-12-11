@@ -59,9 +59,18 @@ Compare the full yearly cost of each, including the time your team still spends.
 
 ## How Junglee helps
 
-Junglee Studios, a TikTok Shop partner agency, offers 2 options. Junglee Brand Academy is for brands running the shop themselves: Academy Core at $499/month or Academy Pro at $999/month, billed monthly, cancel anytime. Designed by JT and the Junglee team. Delivered by AI. Junglee Managed Services is $7,500/month + 5% of shop GMV, a 12-month program with a 90-day review, run with your team by JT and the Junglee team, and it includes everything in Academy Pro.
+Junglee offers both routes, so you can pick the one that fits your team:
 
-See plans at jungleestudios.com/brand-academy or book a strategy call about Junglee Managed Services.
+- **Run it yourselves.** Junglee Brand Academy gives your team daily moves, lessons, insights and tools built on your own shop data.
+- **Have us build it with you.** Junglee Managed Services is a 12-month program with a 90-day review, run with your team by JT and the Junglee team. It includes everything in Academy Pro.
+- **Move between them.** Academy Core can upgrade to Pro in the app, and Pro can move to Managed Services after a strategy call.
+- **One piece only.** Affiliate management, content and LIVE hosting are also available as standalone services.
+
+Designed by JT and the Junglee team. Delivered by AI. Junglee Brand Academy is for brands with a TikTok Shop, and it opens once you connect your shop.
+
+Academy Core is $499/month and Academy Pro is $999/month, billed monthly, cancel anytime. Prefer our team working on the shop with you? Junglee Managed Services is $7,500/month + 5% of shop GMV.
+
+See plans at jungleestudios.com/brand-academy
 
 ## For JT to verify
 

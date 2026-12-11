@@ -55,7 +55,16 @@ Sellers decide. Common reasons are a poor fit with your audience or a weak posti
 
 ## How Junglee Creator Academy helps
 
-Junglee Creator Academy is for approved TikTok Shop creators with 5,000+ followers. It uses your own sales and posting data to help you choose which products are worth a sample request. Designed by JT and the Junglee team. Delivered by AI.
+Samples only pay off when they turn into videos that sell. Junglee Creator Academy helps with both halves:
+
+- **Product research.** Look up any product with TikTok-wide sales and creator data before you ask for a sample.
+- **A top list for your niche.** Products picked for what your audience already buys.
+- **Your showcase and samples together.** Keep track of what you requested and what is in your showcase.
+- **A Video Kit.** When the sample arrives, pick the product and get hooks, a script and captions for it.
+
+Designed by JT and the Junglee team. Delivered by AI. Junglee Creator Academy is for approved TikTok Shop creators with 5,000+ followers.
+
+No subscription. Our fee is 20% of your TikTok Shop commission. You keep 80%. On other income, Junglee takes no fee. The first term is 2 months and you can end it at any time.
 
 Apply at jungleestudios.com/creator-academy
 

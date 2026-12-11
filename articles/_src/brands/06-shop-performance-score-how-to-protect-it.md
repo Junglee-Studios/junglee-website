@@ -61,9 +61,18 @@ Orders from the last 15 days carry full weight, and older orders count less. Ste
 
 ## How Junglee helps
 
-Junglee Brand Academy watches your shop's own score and metrics, flags the one putting you at risk, and tells you what to fix first. Designed by JT and the Junglee team. Delivered by AI.
+Your Shop Performance Score drops quietly before it becomes a problem. Junglee Brand Academy keeps it in view:
 
-See plans at jungleestudios.com/brand-academy or book a strategy call about Junglee Managed Services.
+- **Shop health on your dashboard.** Your score and TikTok's thresholds, shown before a score slips.
+- **Shop protection lessons.** What affects the score and what to do when a metric moves the wrong way.
+- **Daily moves.** Fixes that matter for your shop, surfaced as next steps.
+- **An AI coach.** Ask what is pulling your score down and how to recover it.
+
+Designed by JT and the Junglee team. Delivered by AI. Junglee Brand Academy is for brands with a TikTok Shop, and it opens once you connect your shop.
+
+Academy Core is $499/month and Academy Pro is $999/month, billed monthly, cancel anytime. Prefer our team working on the shop with you? Junglee Managed Services is $7,500/month + 5% of shop GMV.
+
+See plans at jungleestudios.com/brand-academy
 
 ## For JT to verify
 

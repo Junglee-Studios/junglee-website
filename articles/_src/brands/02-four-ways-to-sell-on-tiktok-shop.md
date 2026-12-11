@@ -59,9 +59,18 @@ Ads are not a 5th channel. They put more viewers in front of listings, videos an
 
 ## How Junglee helps
 
-Junglee Brand Academy gives you daily moves built from your own shop data, across all 4 ways to sell on TikTok Shop: ShopTab, Video, LIVE and Affiliate. Designed by JT and the Junglee team. Delivered by AI.
+Most shops lean on 1 or 2 of the 4 ways to sell. Junglee Brand Academy shows you which, and what to do about it:
 
-See plans at jungleestudios.com/brand-academy or book a strategy call about Junglee Managed Services.
+- **Sales by channel.** See how much comes from ShopTab, Video, LIVE and Affiliate for your own shop.
+- **A growth map.** Every growth area scored from your own data, so you know where the shop is thin.
+- **Daily moves.** Next steps each day, built from your shop's numbers.
+- **Playbooks for each channel.** Short lessons by growth phase, each ending with a task to do in the shop.
+
+Designed by JT and the Junglee team. Delivered by AI. Junglee Brand Academy is for brands with a TikTok Shop, and it opens once you connect your shop.
+
+Academy Core is $499/month and Academy Pro is $999/month, billed monthly, cancel anytime. Prefer our team working on the shop with you? Junglee Managed Services is $7,500/month + 5% of shop GMV.
+
+See plans at jungleestudios.com/brand-academy
 
 ## For JT to verify
 

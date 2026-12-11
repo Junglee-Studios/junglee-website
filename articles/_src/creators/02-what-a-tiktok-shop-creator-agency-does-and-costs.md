@@ -1,4 +1,6 @@
 # What does a TikTok Shop creator agency do, and what does it cost?
+Status: approved
+Date: 2026-12-11
 
 **Search description (max 155 characters):** A TikTok Shop creator agency supports creators in return for a share of their Shop commission. What they do, what they cost and what to check first.
 

@@ -45,9 +45,18 @@ One based on your own margin. There is no single correct number across categorie
 
 ## How Junglee helps
 
-Junglee Brand Academy checks your shop's own data against a readiness checklist and helps you set a return target from your real margin. Designed by JT and the Junglee team. Delivered by AI. In Junglee Managed Services, ads are added once organic is performing.
+GMV Max works best when the shop is ready for it. Junglee Brand Academy helps you get there in order:
 
-See plans at jungleestudios.com/brand-academy or book a strategy call about Junglee Managed Services.
+- **Organic first.** Playbooks that build your listings, videos and affiliates before you spend on ads.
+- **Paid-ads coaching.** Academy Pro includes GMV Max guidance and coaching on when to turn it on.
+- **Sales by channel.** See what your shop does without ads, so you can judge what ads add.
+- **Take-home, not only GMV.** The Money tab shows what you keep after fees and costs.
+
+Designed by JT and the Junglee team. Delivered by AI. Junglee Brand Academy is for brands with a TikTok Shop, and it opens once you connect your shop.
+
+Academy Core is $499/month and Academy Pro is $999/month, billed monthly, cancel anytime. Prefer our team working on the shop with you? Junglee Managed Services is $7,500/month + 5% of shop GMV.
+
+See plans at jungleestudios.com/brand-academy
 
 ## For JT to verify
 

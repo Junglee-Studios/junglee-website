@@ -48,9 +48,18 @@ For LIVE-only samples, TikTok states the creator has 14 days after receiving the
 
 ## How Junglee helps
 
-Junglee Brand Academy uses your shop's own data to show which products to sample, which creators have posted, and where samples are going out without content coming back. Designed by JT and the Junglee team. Delivered by AI. Sample strategy is also part of the affiliate management in Junglee Managed Services.
+Samples are a cost until they turn into videos that sell. Junglee Brand Academy helps you spend them well:
 
-See plans at jungleestudios.com/brand-academy or book a strategy call about Junglee Managed Services.
+- **Which products to seed.** See what is selling and which products have no affiliate sales yet.
+- **A margin and pricing calculator.** Include sample cost when you check whether a product makes money.
+- **Creator briefs.** The Video Kit writes a brief for the product, so creators know what to show.
+- **Affiliate lessons.** Sample strategy is part of the affiliate playbooks.
+
+Designed by JT and the Junglee team. Delivered by AI. Junglee Brand Academy is for brands with a TikTok Shop, and it opens once you connect your shop.
+
+Academy Core is $499/month and Academy Pro is $999/month, billed monthly, cancel anytime. Prefer our team working on the shop with you? Junglee Managed Services is $7,500/month + 5% of shop GMV.
+
+See plans at jungleestudios.com/brand-academy
 
 ## For JT to verify
 

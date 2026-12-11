@@ -63,7 +63,16 @@ No. Regular videos grow your audience and let you test hooks without using a sho
 
 ## How Junglee Creator Academy helps
 
-Junglee Creator Academy is for approved TikTok Shop creators with 5,000+ followers. It sets a posting pace for your level and uses your own TikTok Shop data to show which videos to make more of. Designed by JT and the Junglee team. Delivered by AI.
+How often to post is different for every creator. Junglee Creator Academy works it out from your own account:
+
+- **A personal posting plan.** Built from your own posting and sales patterns, with TikTok's standard as the floor.
+- **3 moves every day.** What to post today, which product to push and when.
+- **Your videos, sorted.** See your top, most recent and highest-engagement videos, so you know what to repeat.
+- **A Video Kit.** Hooks, a script and captions for a product, so posting more often does not mean starting from a blank page.
+
+Designed by JT and the Junglee team. Delivered by AI. Junglee Creator Academy is for approved TikTok Shop creators with 5,000+ followers.
+
+No subscription. Our fee is 20% of your TikTok Shop commission. You keep 80%. On other income, Junglee takes no fee. The first term is 2 months and you can end it at any time.
 
 Apply at jungleestudios.com/creator-academy
 

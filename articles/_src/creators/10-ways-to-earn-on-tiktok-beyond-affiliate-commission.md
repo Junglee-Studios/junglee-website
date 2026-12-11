@@ -62,7 +62,16 @@ TikTok Shop affiliate. Then add 1 stream at a time.
 
 ## How Junglee Creator Academy helps
 
-Junglee Creator Academy is for approved TikTok Shop creators with 5,000+ followers, and it covers each of these income streams alongside your own TikTok Shop data. Our fee is 20% of your TikTok Shop commission. On other income, such as Creator Rewards, LIVE gifts, subscriptions and brand deals, Junglee takes no fee.
+Commission is one income stream. Junglee Creator Academy coaches you on the others too:
+
+- **A lesson for each way to earn.** LIVE gifts, Creator Rewards, TikTok One and brand deals off the platform, each with its own lesson.
+- **Brand-ready content.** Lessons on becoming a better brand partner, including pitching with your own numbers.
+- **Your numbers in one place.** See what you earned and which videos drove it, so you can show brands real results.
+- **No fee on the rest.** Junglee's fee applies only to your TikTok Shop commission.
+
+Designed by JT and the Junglee team. Delivered by AI. Junglee Creator Academy is for approved TikTok Shop creators with 5,000+ followers.
+
+No subscription. Our fee is 20% of your TikTok Shop commission. You keep 80%. On other income, Junglee takes no fee. The first term is 2 months and you can end it at any time.
 
 Apply at jungleestudios.com/creator-academy
 

@@ -49,9 +49,18 @@ You can authorize more than 1 app. [VERIFY: whether a shop can be linked to more
 
 ## How Junglee helps
 
-Junglee Brand Academy is for brands with a TikTok Shop. It opens once you add the Junglee app in TikTok Seller Center, which connects your shop so your dashboard, lessons and coaching run on your real shop data. Designed by JT and the Junglee team. Delivered by AI.
+These are the same 2 steps that open Junglee Brand Academy, and the app walks you through them:
 
-See plans at jungleestudios.com/brand-academy or book a strategy call about Junglee Managed Services.
+- **A setup checklist.** Step-by-step instructions for approving Junglee Studios as your partner agency and adding the Junglee app.
+- **Your shop, connected.** Once the app is added, your sales, products and orders flow in each night.
+- **Everything built on your data.** Daily moves, insights, lessons and the AI coach all use your own shop's numbers.
+- **We're a TikTok-approved app.** Access is granted on TikTok's own authorization screens, and you can remove it in Seller Center.
+
+Designed by JT and the Junglee team. Delivered by AI. Junglee Brand Academy is for brands with a TikTok Shop, and it opens once you connect your shop.
+
+Academy Core is $499/month and Academy Pro is $999/month, billed monthly, cancel anytime. Prefer our team working on the shop with you? Junglee Managed Services is $7,500/month + 5% of shop GMV.
+
+See plans at jungleestudios.com/brand-academy
 
 ## For JT to verify
 

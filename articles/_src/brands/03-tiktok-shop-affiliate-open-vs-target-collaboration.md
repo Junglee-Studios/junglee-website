@@ -52,9 +52,18 @@ TikTok states up to 1,000 target collaborations in 24 hours.
 
 ## How Junglee helps
 
-Junglee Brand Academy looks at your shop's own affiliate data and tells you which products to open, which creators to target and what to do next each week. Designed by JT and the Junglee team. Delivered by AI.
+Setting up collaborations is the start. Junglee Brand Academy helps you run the program:
 
-See plans at jungleestudios.com/brand-academy or book a strategy call about Junglee Managed Services.
+- **Affiliate lessons.** Hands-on lessons on open and target collaboration, including a tour of the Seller Center affiliate tools.
+- **Products without affiliates.** See which of your selling products have no affiliate sales yet.
+- **Creator briefs.** The Video Kit writes a brief for a product that you can hand to your affiliates.
+- **Affiliate sales in view.** See how much of your shop's sales come from affiliates and how that changes month to month.
+
+Designed by JT and the Junglee team. Delivered by AI. Junglee Brand Academy is for brands with a TikTok Shop, and it opens once you connect your shop.
+
+Academy Core is $499/month and Academy Pro is $999/month, billed monthly, cancel anytime. Prefer our team working on the shop with you? Junglee Managed Services is $7,500/month + 5% of shop GMV.
+
+See plans at jungleestudios.com/brand-academy
 
 ## For JT to verify
 

@@ -49,7 +49,16 @@ If you set a Shop Ads commission rate, that rate applies to orders generated fro
 
 ## How Junglee helps
 
-Junglee Brand Academy reads your own shop data and shows what each order really leaves you after fees, commission and ads, product by product. Designed by JT and the Junglee team. Delivered by AI.
+Fees matter because they decide what you keep. Junglee Brand Academy shows that for your own shop:
+
+- **Take-home after fees.** The Money tab shows what you keep after TikTok's fees and commissions, not only GMV.
+- **A margin and pricing calculator.** Check whether a product makes money after fees, commission, shipping and samples.
+- **Settlements in view.** See what has been paid out and what is still pending.
+- **An AI coach.** Ask where your margin is going and what to change.
+
+Designed by JT and the Junglee team. Delivered by AI. Junglee Brand Academy is for brands with a TikTok Shop, and it opens once you connect your shop.
+
+Academy Core is $499/month and Academy Pro is $999/month, billed monthly, cancel anytime. Prefer our team working on the shop with you? Junglee Managed Services is $7,500/month + 5% of shop GMV.
 
 See plans at jungleestudios.com/brand-academy
 

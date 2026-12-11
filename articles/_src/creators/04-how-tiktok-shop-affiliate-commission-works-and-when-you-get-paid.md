@@ -58,7 +58,16 @@ A sale through your tagged video is credited to you even if it comes later. [VER
 
 ## How Junglee Creator Academy helps
 
-Junglee Creator Academy is for approved TikTok Shop creators with 5,000+ followers. It works from your own orders and commission data to show which videos and products are paying you. No subscription. Our fee is 20% of your TikTok Shop commission. You keep 80%.
+Knowing how commission works is step one. Junglee Creator Academy shows you what yours is doing:
+
+- **Your earnings in one place.** What you earned, what is settled and what is still pending, from your own TikTok Shop data.
+- **Which videos actually sold.** See the videos and products behind your commission, so you make more of what works.
+- **Products worth your time.** Product research with commission rates, so you can compare before you post.
+- **An AI coach.** Ask why a month was up or down and what to try next.
+
+Designed by JT and the Junglee team. Delivered by AI. Junglee Creator Academy is for approved TikTok Shop creators with 5,000+ followers.
+
+No subscription. Our fee is 20% of your TikTok Shop commission. You keep 80%. On other income, Junglee takes no fee. The first term is 2 months and you can end it at any time.
 
 Apply at jungleestudios.com/creator-academy
 

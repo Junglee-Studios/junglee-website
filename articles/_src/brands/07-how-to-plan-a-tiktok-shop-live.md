@@ -50,9 +50,18 @@ Yes. A target collaboration can ask for LIVE content, and samples can be tied to
 
 ## How Junglee helps
 
-Junglee Brand Academy helps you plan each show around your own shop data: which products to lead with, and what last week's LIVE numbers say to change. Designed by JT and the Junglee team. Delivered by AI. Junglee Managed Services includes LIVE playbooks for your team, and LIVE hosting is available as an add-on.
+A good LIVE is planned days ahead. Junglee Brand Academy gives you the plan and the results:
 
-See plans at jungleestudios.com/brand-academy or book a strategy call about Junglee Managed Services.
+- **A campaign and LIVE calendar.** Plan your LIVEs next to your shop's promotions, with past LIVEs pulled in from TikTok Shop.
+- **LIVE playbooks.** Lessons on planning, promoting and running a LIVE, each ending with a task.
+- **LIVE results.** See what each LIVE sold and how LIVE compares with your other channels.
+- **Want a host?** Branded Live Selling with a trained host is available from Junglee as an add-on.
+
+Designed by JT and the Junglee team. Delivered by AI. Junglee Brand Academy is for brands with a TikTok Shop, and it opens once you connect your shop.
+
+Academy Core is $499/month and Academy Pro is $999/month, billed monthly, cancel anytime. Prefer our team working on the shop with you? Junglee Managed Services is $7,500/month + 5% of shop GMV.
+
+See plans at jungleestudios.com/brand-academy
 
 ## For JT to verify
 
