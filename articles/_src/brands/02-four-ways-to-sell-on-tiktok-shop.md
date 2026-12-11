@@ -1,4 +1,6 @@
 # The 4 ways to sell on TikTok Shop: ShopTab, Video, LIVE and Affiliate
+Status: approved
+Date: 2026-12-11
 
 **Search description (max 155 characters):** TikTok Shop has 4 selling channels: ShopTab, shoppable Video, LIVE and Affiliate. Here is what each one does and which to start with as a brand.
 
