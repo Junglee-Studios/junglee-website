@@ -51,7 +51,6 @@ An agency can ask to extend the link or change the commission split. Both arrive
 No. A link only starts after you tick the boxes and accept the request yourself.
 
 **Where do I find the linking request?** In TikTok, go to your Profile, tap Inbox, then select Monetization. The request from the agency is listed there.
-The request also shows in your TikTok notifications, which is the easiest place to find it. [VERIFY: exact menu path to the Partnerships page in the current app]
 
 **Do I have to accept a link request?**
 No. You can tap Decline.
