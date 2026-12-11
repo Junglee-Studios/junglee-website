@@ -25,7 +25,7 @@ def nav_for(page):
 
 def main():
     changed, check = [], "--check" in sys.argv
-    for f in sorted(list(ROOT.glob("*.html")) + list(ROOT.glob("brands/*.html"))):
+    for f in sorted(list(ROOT.glob("*.html")) + list(ROOT.glob("brands/*.html")) + list(ROOT.glob("articles/*.html"))):
         if f.name in SKIP and f.parent == ROOT:
             continue
         s = f.read_text()
