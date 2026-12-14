@@ -1,4 +1,6 @@
 # How to work out your real margin on TikTok Shop
+Status: approved
+Date: 2026-12-14
 
 **Search description (max 155 characters):** Work out what one TikTok Shop order really leaves you after product cost, TikTok fees, creator commission, shipping, returns and ads.
 

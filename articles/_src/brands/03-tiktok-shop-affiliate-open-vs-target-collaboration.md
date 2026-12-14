@@ -1,4 +1,6 @@
 # How to set up a TikTok Shop affiliate program: open versus target collaboration
+Status: approved
+Date: 2026-12-14
 
 **Search description (max 155 characters):** Open collaboration shows your products to all TikTok Shop creators. Target collaboration invites creators you pick. Here is how to set up both.
 
@@ -59,7 +61,7 @@ Setting up collaborations is the start. Junglee Brand Academy helps you run the 
 - **Affiliate lessons.** Hands-on lessons on open and target collaboration, including a tour of the Seller Center affiliate tools.
 - **Products without affiliates.** See which of your selling products have no affiliate sales yet.
 - **Creator briefs.** The Video Kit writes a brief for a product that you can hand to your affiliates.
-- **Or we run it for you.** With Affiliate Management, Junglee creates the briefs, branding and the dos and don'ts, so affiliates have the guidance to make the right content for your products.
+- **Or we run it for you.** With Affiliate Management, Junglee creates the briefs, branding and the dos and don'ts, so affiliates have the guidance to make the right content for your products. We also build your outreach tiers, decide which products go in each tier, and give you a true strategy for affiliate growth.
 - **Affiliate sales in view.** See how much of your shop's sales come from affiliates and how that changes month to month.
 
 Designed by JT and the Junglee team. Delivered by AI. Junglee Brand Academy is for brands with a TikTok Shop, and it opens once you connect your shop.

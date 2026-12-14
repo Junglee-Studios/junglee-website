@@ -1,4 +1,6 @@
 # What is the TikTok Shop Performance Score, and how do you protect it?
+Status: approved
+Date: 2026-12-14
 
 **Search description (max 155 characters):** The Shop Performance Score (SPS) is TikTok Shop's 0 to 5 rating of your shop. See what it measures, what each level unlocks and how to keep it high.
 

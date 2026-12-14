@@ -1,4 +1,6 @@
 # How to send samples to creators on TikTok Shop
+Status: approved
+Date: 2026-12-14
 
 **Search description (max 155 characters):** A step-by-step guide for brands: set sample rules in TikTok Seller Center, approve the right creators, ship fast and track who actually posts.
 

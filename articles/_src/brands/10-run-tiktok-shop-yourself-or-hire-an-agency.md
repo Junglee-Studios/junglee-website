@@ -1,4 +1,6 @@
 # Run TikTok Shop yourself or hire an agency: how to decide
+Status: approved
+Date: 2026-12-14
 
 **Search description (max 155 characters):** A fair guide for brands: when running TikTok Shop in-house makes sense, when an agency does, and the questions to ask before you sign.
 

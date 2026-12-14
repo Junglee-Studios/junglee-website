@@ -1,4 +1,6 @@
 # What is GMV Max on TikTok Shop, and when should a brand use it?
+Status: approved
+Date: 2026-12-14
 
 **Search description (max 155 characters):** GMV Max is TikTok Shop's automated ad campaign. Learn what it does, what your shop needs before turning it on, and how to run it carefully.
 

@@ -1,4 +1,6 @@
 # How to plan a TikTok Shop LIVE: a simple run of show for brands
+Status: approved
+Date: 2026-12-14
 
 **Search description (max 155 characters):** Plan a TikTok Shop LIVE step by step: pick products, set up the room, write the show in beats, promote it, then review the numbers afterward.
 

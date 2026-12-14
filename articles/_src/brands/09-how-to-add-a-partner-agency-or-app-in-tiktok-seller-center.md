@@ -1,4 +1,6 @@
 # How to add a partner agency or app in TikTok Seller Center
+Status: approved
+Date: 2026-12-14
 
 **Search description (max 155 characters):** Approve a TikTok Shop partner agency from the Partner tab in Seller Center, then add its app from Apps in the left menu and tap Authorize.
 
@@ -28,7 +30,7 @@ The agency can also email you a direct link to the request. With Junglee, we sen
 ## Step 2: add the app
 
 1. In Seller Center, open Apps at the bottom of the left menu.
-2. Search for the app by name. Ours is listed as Junglee Studios.
+2. Search for the app by name. Ours is listed as Junglee Academy Hub.
 3. Review the data the app is asking for.
 4. Tap **Authorize**.
 5. You are sent back to the app, now connected to your shop.
