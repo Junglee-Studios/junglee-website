@@ -1,4 +1,6 @@
 # What is the TikTok Shop Performance Score, and how do you protect it?
+Status: approved
+Date: 2026-12-14
 
 **Search description (max 155 characters):** The Shop Performance Score (SPS) is TikTok Shop's 0 to 5 rating of your shop. See what it measures, what each level unlocks and how to keep it high.
 
@@ -51,7 +53,7 @@ Product satisfaction carries extra weight. TikTok states that if that score fall
 ## Common questions
 
 **I am a new shop. Will a couple of bad orders sink my score?**
-TikTok has protections for low order-volume sellers. [VERIFY: summarize the current small-seller protection in 1 sentence, or leave as is]
+Yes, they can. A couple of valid bad orders can lower your score, and the effect feels larger when your shop has fewer completed orders, because each order is a bigger share of the data. A score is shown once the shop has at least 30 eligible delivered orders in the previous 90 days. How much it moves depends on which metric the orders affect and how much order history you have.
 
 **Do sample orders affect it?**
 TikTok states refundable samples sent to creators are not counted.
@@ -76,6 +78,6 @@ See plans at jungleestudios.com/brand-academy
 
 ## For JT to verify
 
-- [VERIFY] Whether to describe the small-seller protection in detail (the source gives specific conditions: 3 or fewer affected orders, 30 or fewer completed orders, store under 180 days old).
-- Everything else is from TikTok Shop Academy "Guide to Shop Performance Score (SPS)" (US, updated 22 Jun 2026), which I read in full: 0 to 5 scale, 30 orders in 90 days, 6 metrics, time weighting, thresholds 2.5, 3.5, 4.0, the below-3.0 rule, menu path, appeals. These depend on TikTok's current rules and should be re-checked before publishing.
-- The same article lists visibility increases of 10%, 20% and 30% at different levels. I left those out because TikTok calls them estimates.
+- From JT on 2026-12-14: the answer for new shops with a few bad orders.
+- Everything else is from TikTok Shop Academy "Guide to Shop Performance Score (SPS)" (US, updated 22 Jun 2026). Re-check before relying on the thresholds long term.
+- Alerts: the dashboard shows your score and warns on sharp sales drops today. Alerts tied to individual SPS metrics are not built yet, so the article does not promise them.

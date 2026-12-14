@@ -1,8 +1,10 @@
 # How to add a partner agency or app in TikTok Seller Center
+Status: approved
+Date: 2026-12-14
 
-**Search description (max 155 characters):** Two separate steps: approve a TikTok Shop partner agency through its approval link, then add its app from the Seller Center App Store and tap Authorize.
+**Search description (max 155 characters):** Approve a TikTok Shop partner agency from the Partner tab in Seller Center, then add its app from Apps in the left menu and tap Authorize.
 
-**Short answer:** You add a partner agency by opening the approval link the agency sends you and approving it inside TikTok Seller Center. You add an app by opening it in the Seller Center App Store, signing in as the shop owner, and tapping Authorize.
+**Short answer:** To add a partner agency, sign in to TikTok Seller Center as the shop owner, open the Partner tab, find the linking request under My services and approve it. To add an app, open Apps at the bottom of the left menu, search for it, and tap Authorize.
 
 ## Agency and app are 2 different things
 
@@ -13,20 +15,22 @@ Some partners ask for both. Junglee Studios does: it is a TikTok Shop partner ag
 
 ## Before you start
 
-- Sign in with the shop owner account. [VERIFY: whether a sub-account with admin rights can approve a partner or authorize an app, or only the main account]
+- Sign in with the shop owner account. Only the shop owner can approve a partner agency or authorize an app.
 - Know who you are approving. Check the company name on the approval screen matches the agency you signed with.
 
 ## Step 1: approve the partner agency
 
-1. Ask the agency for its approval link. Each link is created for your shop.
-2. Open the link while signed in to TikTok Seller Center.
-3. Approve it. [VERIFY: exact button name on the Seller Center approval screen]
-4. Tell the agency you have approved it. The agency confirms the link on its side. With Junglee this usually takes 1 business day.
+1. Sign in to TikTok Seller Center as the shop owner.
+2. Open the Partner tab in the left menu.
+3. Click the ... menu and choose My services. The linking request from the agency is listed there.
+4. Open the request and approve it.
+
+The agency can also email you a direct link to the request. With Junglee, we send that link and confirm on our side once you have approved, usually within 1 business day.
 
 ## Step 2: add the app
 
-1. Open the app's page in the Seller Center App Store. [VERIFY: where the App Store sits in the current Seller Center menu]
-2. Sign in as the shop owner.
+1. In Seller Center, open Apps at the bottom of the left menu.
+2. Search for the app by name. Ours is listed as Junglee Academy Hub.
 3. Review the data the app is asking for.
 4. Tap **Authorize**.
 5. You are sent back to the app, now connected to your shop.
@@ -34,7 +38,7 @@ Some partners ask for both. Junglee Studios does: it is a TikTok Shop partner ag
 ## After you connect
 
 - **Re-authorize when asked.** If an app adds a feature that needs new data, it may ask you to authorize again from the App Store.
-- **Remove access you no longer use.** [VERIFY: where in Seller Center to remove an app's authorization or unlink a partner agency]
+- **Removing access.** Ask the partner to remove it for you. With Junglee, tell us and we will remove our app's access to your shop.
 
 ## Common questions
 
@@ -42,10 +46,10 @@ Some partners ask for both. Junglee Studios does: it is a TikTok Shop partner ag
 Use apps listed in the Seller Center App Store and read the consent screen. Authorize only if you understand why the app needs that data.
 
 **Does approving an agency give it control of my shop?**
-It links the agency to your shop as a partner. [VERIFY: exactly what a linked partner can see or do by default, and what needs separate permission]
+It depends on the type of link the agency requests. A full management link does give the agency control to help manage your shop, so check what you are approving and only approve a partner you have an agreement with.
 
-**Can I have more than 1 agency or app?**
-You can authorize more than 1 app. [VERIFY: whether a shop can be linked to more than 1 partner agency at a time]
+**Can I have more than 1 app?**
+Yes. You can authorize more than 1 app, and there is no limit.
 
 ## How Junglee helps
 
@@ -64,12 +68,5 @@ See plans at jungleestudios.com/brand-academy
 
 ## For JT to verify
 
-- [VERIFY] Whether only the main owner account can approve a partner and authorize an app.
-- [VERIFY] Exact button name on the partner approval screen.
-- [VERIFY] Where the App Store sits in the Seller Center menu.
-- [VERIFY] How to remove an app or unlink a partner agency.
-- [VERIFY] What a linked partner agency can see or do by default.
-- [VERIFY] Whether a shop can link more than 1 partner agency.
-- No TikTok page on partner or app authorization was in the catalog, so I read none. Steps follow the app's own setup flow (approval link, then App Store, sign in as shop owner, tap Authorize, "usually within one business day").
-- The app's code calls the link a "Partner Center approval link". Confirm the public wording "approval link".
-- Confirm "Each link is created for your shop" is accurate for all agencies, or soften it.
+- From JT on 2026-12-14: only the shop owner can approve; the Partner tab, the ... menu and My services; Apps at the bottom of the left menu; removal is done by the partner on request; a full management link gives control; there is no limit on apps.
+- The article no longer says whether a shop can link more than 1 partner agency, because that was not confirmed.

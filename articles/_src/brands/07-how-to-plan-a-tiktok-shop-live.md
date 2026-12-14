@@ -1,4 +1,6 @@
 # How to plan a TikTok Shop LIVE: a simple run of show for brands
+Status: approved
+Date: 2026-12-14
 
 **Search description (max 155 characters):** Plan a TikTok Shop LIVE step by step: pick products, set up the room, write the show in beats, promote it, then review the numbers afterward.
 
@@ -43,7 +45,7 @@ A LIVE audience keeps changing, so plan a loop you can repeat about every 10 min
 Start with 1 well-prepared weekly show at a fixed time. Consistency helps viewers return.
 
 **How long should it run?**
-[VERIFY: any TikTok guidance on recommended LIVE length for sellers. Otherwise: long enough to repeat your loop several times.]
+At least 2 to 3 hours, and longer is better. A longer show gives more viewers the chance to come across it on their For You page. A short LIVE does not build up enough activity for TikTok to push it to a wider audience, and it may end before that happens.
 
 **Can creators go LIVE for my brand?**
 Yes. A target collaboration can ask for LIVE content, and samples can be tied to a LIVE.
@@ -65,9 +67,6 @@ See plans at jungleestudios.com/brand-academy
 
 ## For JT to verify
 
-- [VERIFY] Any TikTok guidance on LIVE length.
-- Depends on current TikTok rules: SPS 2.5 for Flash Deals (TikTok "Guide to Shop Performance Score (SPS)", updated 22 Jun 2026).
-- Room setup and hook advice are from TikTok Shop Academy "Roadmap to LIVE Success" (updated 14 Apr 2025). The post-show review follows "LIVE Traffic Playbook" (updated 18 May 2026). I read the opening sections of both, not every section.
-- "About every 10 minutes", founder-hosted first shows and 1 weekly show are from the Academy lesson "LIVE Selling for Brands".
-- The lesson quotes a LIVE hosting price that differs from the website's add-on pricing. I stated no add-on price here.
-- Any eligibility requirement to go LIVE as a seller (not covered in my sources) is not mentioned. Add if one applies.
+- From JT on 2026-12-14: LIVE length of at least 2 to 3 hours.
+- Flash Deals need a Shop Performance Score of 2.5 (TikTok SPS guide, updated 22 Jun 2026).
+- The run-of-show beats come from the Academy LIVE lesson.

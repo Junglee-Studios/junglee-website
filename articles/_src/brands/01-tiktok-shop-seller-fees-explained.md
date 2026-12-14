@@ -21,7 +21,7 @@ TikTok changes these rates from time to time and sometimes runs temporary reduct
 
 **Set by you**
 
-- **Creator (affiliate) commission.** You choose the rate for each product. TikTok allows a rate from 1% to 80%. In practice, 10% to 20% is the range where creators tend to engage.
+- **Creator (affiliate) commission.** You choose the rate for each product. TikTok allows a rate from 1% to 80%. Junglee's recommendation is 15% to 25%.
 - **Ads.** Optional. You set a daily budget for ads on your own videos, LIVEs and products. You can also set a return target, so the sales your ads generate are meant to cover what you spend. Separately, you can set a Shop Ads commission rate for creator videos used in ads.
 - **Promotions.** Discounts, coupons and flash deals you fund come out of your price.
 - **Shipping and fulfillment.** Postage, packaging, and your warehouse or 3PL.
