@@ -19,7 +19,7 @@ A product can sit in both at once. A creator is paid only 1 commission rate per 
 
 TikTok requires a Shop Performance Score of at least 3.5 for Affiliate eligibility. If your score falls below 3.0, active affiliate plans are removed until you are back at 3.5.
 
-Decide your commission from your margin first. A working range for many brands is 10% to 20%.
+Decide your commission from your margin first. Junglee's recommendation is 15% to 25%.
 
 ## Set up an open collaboration
 
@@ -44,11 +44,13 @@ Decide your commission from your margin first. A working range for many brands i
 **Which should I set up first?**
 Open collaboration, so creators can find you. Then add target collaborations for creators who fit your niche.
 
-**Can I change the commission later?**
-Yes, but changes do not apply immediately. [VERIFY: TikTok's summary says target edits apply in 5 days and open edits in 30 days. Confirm the current timing and whether it applies to increases as well as decreases.]
+One caution: an open collaboration is visible to every affiliate. If it is not set up carefully, commission and free samples can turn into a loss. You can set different options by creator tier. We recommend free samples for higher-tier creators and refundable samples for lower tiers, so you stay within your product seeding budget.
 
-**How many target invitations can I send?**
-TikTok states up to 1,000 target collaborations in 24 hours.
+**Can I change the commission later?**
+Yes. When you set an open collaboration rate, creators promoting that product keep that rate for at least 30 days. If you raise the rate, creators with the product in their showcase get the higher rate immediately. If you lower it, they keep their original rate until the 30-day lock ends, and TikTok notifies them 2 days before it changes.
+
+**How many creators can I reach out to?**
+Weekly limits apply to creators you have not contacted before and creators who did not respond. The limit depends on your GMV over the last 30 days: up to $2,000 in GMV, 2,000 creators a week; $2,000 to $50,000, 7,000 a week; above $50,000, no limit. Limits reset every Sunday at 12:00 PM (UTC-8).
 
 ## How Junglee helps
 
@@ -57,9 +59,12 @@ Setting up collaborations is the start. Junglee Brand Academy helps you run the 
 - **Affiliate lessons.** Hands-on lessons on open and target collaboration, including a tour of the Seller Center affiliate tools.
 - **Products without affiliates.** See which of your selling products have no affiliate sales yet.
 - **Creator briefs.** The Video Kit writes a brief for a product that you can hand to your affiliates.
+- **Or we run it for you.** With Affiliate Management, Junglee creates the briefs, branding and the dos and don'ts, so affiliates have the guidance to make the right content for your products.
 - **Affiliate sales in view.** See how much of your shop's sales come from affiliates and how that changes month to month.
 
 Designed by JT and the Junglee team. Delivered by AI. Junglee Brand Academy is for brands with a TikTok Shop, and it opens once you connect your shop.
+
+Prefer us to run your affiliate program for you? Junglee offers standalone Affiliate Management at $4,000/month + 5% of affiliate GMV, with a 6-month minimum. It is included in Junglee Managed Services.
 
 Prefer our team working on the shop with you? Ask about Junglee Managed Services.
 
@@ -67,7 +72,6 @@ See plans at jungleestudios.com/brand-academy
 
 ## For JT to verify
 
-- [VERIFY] Timing of commission edits (5 days for target, 30 days for open) and whether it applies to all edits or only decreases. This came from the article's summary line only.
-- Depends on current TikTok rules, all from TikTok Shop Academy "Setting Up Affiliate Collaborations" (shown as updated 9 Dec 2026): 1% to 80% commission range, target rate overrides open rate, batches of 50, 1,000 target collaborations per 24 hours, content type locked after sending, menu names (Open collaboration, Target collaboration, Manage creators, Auto-add products, Batch add).
-- SPS 3.5 eligibility and the below-3.0 removal rule are from TikTok "Guide to Shop Performance Score (SPS)", updated 22 Jun 2026.
-- The 10% to 20% range is from the Academy lesson, not TikTok.
+- From JT on 2026-12-14: Junglee's 15% to 25% recommendation, the open collaboration caution and sample tiering, the 30-day commission lock rules, and the weekly outreach limits by GMV.
+- Menu names and steps come from TikTok Shop Academy "Setting Up Affiliate Collaborations" (shown as updated 9 Dec 2026). Re-check if TikTok changes the screens.
+- This article uses TikTok's own terms "free samples" and "refundable samples". Confirm you are comfortable with that; it does not describe Junglee's offering.

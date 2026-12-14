@@ -2,7 +2,7 @@
 
 **Search description (max 155 characters):** A fair guide for brands: when running TikTok Shop in-house makes sense, when an agency does, and the questions to ask before you sign.
 
-**Short answer:** Run TikTok Shop yourself if you have someone with real weekly hours for it and you are still learning what sells. Consider an agency when the work is clear but your team cannot keep up with it, and you can afford the fee from the margin the channel produces.
+**Short answer:** Run TikTok Shop yourself if you have someone with real hours for it every day and you are still learning what sells. Consider an agency when the work is clear but your team cannot keep up with it, and you can afford the fee from the margin the channel produces.
 
 ## First, list the work
 
@@ -22,7 +22,7 @@ Write down who does each one today and what is slipping. That gap is what you ar
 ## When doing it yourself makes sense
 
 - **You are early.** You are still finding which products and angles sell. Nobody can outsource that learning for you.
-- **Someone owns it.** One person has dedicated hours each week, not leftover time.
+- **Someone owns it.** One person has dedicated hours each day, not leftover time. Fulfillment and order management need attention right away.
 - **Your margin is thin.** A monthly retainer plus a percentage of sales may not fit.
 - **You want the skill in-house.** You plan to build a team around the channel.
 
@@ -49,13 +49,13 @@ Be careful with anyone who guarantees sales numbers.
 ## Common questions
 
 **Can an agency fix a product that is not selling?**
-Rarely. An agency scales what already works. Product, price and listing come first.
+It depends on why it is not selling. If the cause is the listing, the content or too few creators, an agency can help. If the cause is the product itself or its price, that has to be fixed first.
 
 **Can I start alone and switch later?**
 Yes. Many brands do. Review the decision each quarter.
 
 **Is an agency cheaper than hiring?**
-Compare the full yearly cost of each, including the time your team still spends.
+Compare the full yearly cost of each, including the time your team still spends. When you add up every role it takes to run a full TikTok Shop, an agency is sometimes the more affordable option until you can build a full in-house team.
 
 ## How Junglee helps
 
@@ -74,6 +74,5 @@ See plans at jungleestudios.com/brand-academy
 
 ## For JT to verify
 
-- No [VERIFY] items.
-- Confirm prices and terms are current: Academy Core $499/month, Academy Pro $999/month, Junglee Managed Services $7,500/month + 5% of shop GMV, 12 months, 90-day review.
-- No TikTok rule is stated in this guide.
+- From JT on 2026-12-14: daily (not weekly) ownership, the answer on products that are not selling, and the cost comparison with an in-house team.
+- This article keeps Junglee's prices in the closing because cost is its subject: Academy Core $499/month, Academy Pro $999/month, Junglee Managed Services $7,500/month + 5% of shop GMV.

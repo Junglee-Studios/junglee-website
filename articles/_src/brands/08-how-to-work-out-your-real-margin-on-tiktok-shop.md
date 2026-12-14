@@ -14,7 +14,7 @@
 
 2. **Subtract product cost.** Include inbound freight and duties to get it to your warehouse.
 
-3. **Subtract TikTok's referral fee.** Read the rate from a settled order in Seller Center. [VERIFY: current US referral fee and what it is calculated on]
+3. **Subtract TikTok's referral fee.** The rate depends on the product's category: 6% in most, 5% in a few. It is charged on the price after your discount, plus any shipping the customer paid. See [TikTok Shop seller fees explained](/articles/tiktok-shop-seller-fees-explained).
 
 4. **Subtract creator commission.** Use the rate set in your collaboration.
 
@@ -79,6 +79,5 @@ See plans at jungleestudios.com/brand-academy
 
 ## For JT to verify
 
-- [VERIFY] Current US referral fee and its calculation base. The worked example deliberately leaves it out.
-- The worked example uses invented numbers and is labeled as such. Confirm you are comfortable publishing an example with a 15% commission.
-- The cost list follows the Academy lesson "Unit Economics: Know Your Real Margin". Confirm whether a separate payment processing fee should be listed for US sellers.
+- From JT on 2026-12-14: the referral fee is correct and depends on the product category.
+- The worked example uses made-up numbers and is labelled as such.

@@ -2,13 +2,13 @@
 
 **Search description (max 155 characters):** GMV Max is TikTok Shop's automated ad campaign. Learn what it does, what your shop needs before turning it on, and how to run it carefully.
 
-**Short answer:** GMV Max is TikTok's automated campaign type for TikTok Shop: you set a target and a budget, and TikTok decides where to show your products and content to maximize total shop sales (GMV). Use it once you have products that already convert and a steady supply of creator content, not as a way to find your first sales.
+**Short answer:** GMV Max is TikTok's automated Shop Ads campaign type for TikTok Shop: you set a target and a budget, and TikTok decides where to show your products and content to maximize total shop sales (GMV). Use it once you have products that already convert and a steady supply of creator content, not as a way to find your first sales.
 
 ## What GMV Max does
 
 With a manual campaign, you choose the audience, the creative and the placements. With GMV Max, you give TikTok a return target and a budget, and the system works across your listings, your content and affiliate creator content.
 
-[VERIFY: current list of placements GMV Max uses, and whether TikTok now requires GMV Max for all Shop Ads in the US]
+GMV Max is now the only way to run ads behind TikTok Shop products. It is also required to take part in platform campaigns such as Black Friday and Cyber Monday and the holiday season.
 
 ## When your shop is ready
 
@@ -23,7 +23,7 @@ Use this checklist before turning it on:
 ## How to run it carefully
 
 1. **Set a target you would accept manually.** Work out the lowest return on ad spend that still leaves a margin, and start there.
-2. **Set a budget you can hold for about 2 weeks.** The system needs a learning period, and changing settings daily resets what it has learned. [VERIFY: TikTok's own stated learning period for GMV Max]
+2. **Set a budget you can hold for at least 7 days.** GMV Max usually needs about 7 days, or around 25 results, before performance starts to settle. Expect delivery, return and cost to move around in that first week, and avoid changing settings daily, which resets what it has learned.
 3. **Watch the product mix.** Check which products receive the spend, and keep those listings and stock ready.
 4. **Judge on a full week, not a day.** Daily numbers move around.
 5. **Look at total shop results.** Compare overall sales and margin before and after, not only the figure the ad dashboard reports.
@@ -60,7 +60,5 @@ See plans at jungleestudios.com/brand-academy
 
 ## For JT to verify
 
-- [VERIFY] Current GMV Max placements, and whether GMV Max is now mandatory for Shop Ads in the US.
-- [VERIFY] TikTok's stated learning period. The "about 2 weeks" figure is from the Academy lesson "GMV Max: When It Prints and When It Burns".
-- No TikTok page on GMV Max was in the catalog, so I read none. Everything in this guide comes from the Academy lessons, except the Shop Ads commission fallback, which is from TikTok Shop Academy "Setting Up Affiliate Collaborations".
-- "Boosting promotes a single video" is a general description. Confirm it matches the current product.
+- From JT on 2026-12-14: GMV Max is the only way to run ads behind TikTok Shop products and is required for platform campaigns; the learning period is about 7 days or around 25 results.
+- The readiness checklist comes from the Academy lesson on GMV Max, not from a TikTok page.

@@ -10,7 +10,7 @@ Creators make better content with the product in their hands. TikTok also states
 
 ## Step by step
 
-1. **Pick the products.** Start with 1 or 2 that already sell and have enough stock.
+1. **Pick the products.** Start with 1 or 2 that already sell and have enough stock. Think about your cost of goods and your shipping cost together: that total is what each free sample really costs you.
 
 2. **Set who qualifies.** On the **Sample Settings** page in the Affiliate Center, set creator eligibility thresholds. TikTok lets you filter by main content category, follower count, sales volume and volume of shoppable content.
 
@@ -41,10 +41,10 @@ There is no single follower number that predicts sales. Look for:
 TikTok states that refundable samples sent to creators are not counted toward the score, and sample orders do not count toward the 30 delivered orders needed to receive a score.
 
 **How long does a creator have to post?**
-For LIVE-only samples, TikTok states the creator has 14 days after receiving the sample to feature the product in a LIVE. [VERIFY: the deadline for short video samples]
+For a free sample, the creator is required to post the agreed content within 14 days of delivery.
 
 **What if a creator never posts?**
-[VERIFY: what TikTok does when a creator does not fulfill a sample, and how refundable samples work for the seller]
+Once the product has been delivered for at least 14 days, you can leave a rating for the incomplete collaboration. If the creator asked for more time, wait until 21 days after delivery. If they appealed, you can rate them once the appeal is resolved.
 
 ## How Junglee helps
 
@@ -57,14 +57,14 @@ Samples are a cost until they turn into videos that sell. Junglee Brand Academy 
 
 Designed by JT and the Junglee team. Delivered by AI. Junglee Brand Academy is for brands with a TikTok Shop, and it opens once you connect your shop.
 
+Prefer us to run your affiliate program for you? Junglee offers standalone Affiliate Management at $4,000/month + 5% of affiliate GMV, with a 6-month minimum. It is included in Junglee Managed Services.
+
 Prefer our team working on the shop with you? Ask about Junglee Managed Services.
 
 See plans at jungleestudios.com/brand-academy
 
 ## For JT to verify
 
-- [VERIFY] Posting deadline for short video samples.
-- [VERIFY] Consequence for creators who do not fulfill, and how refundable samples work for sellers.
-- I could not find a seller-side sample guide in the catalog. Sample steps come from TikTok Shop Academy "Setting Up Affiliate Collaborations" (shown as updated 9 Dec 2026): Sample Settings page, eligibility filters, quantity and request period, manual or automatic approval, Ready to Ship tab on Sample Requests, content type locked after sending, 14-day LIVE requirement, samples improving creator recommendations.
-- TikTok's toggle names include the word "free" ("Free sample available", "Set up Free Sample"). I left the word out of the guide. Decide whether to quote the exact toggle names.
-- SPS exclusions are from TikTok "Guide to Shop Performance Score (SPS)", updated 22 Jun 2026.
+- From JT on 2026-12-14: the cost guidance, the 14-day posting requirement, and the rating rules (14 days, 21 days with an extension, after an appeal).
+- Sample settings steps come from TikTok Shop Academy "Setting Up Affiliate Collaborations" (shown as updated 9 Dec 2026).
+- This article uses TikTok's own term "free sample". Confirm you are comfortable with that.
